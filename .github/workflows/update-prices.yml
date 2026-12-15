@@ -1,0 +1,42 @@
+name: Daily CPU Price Update
+
+on:
+  schedule:
+    # 毎日 日本時間 09:00 と 19:00 (UTC 00:00 / 10:00) に自動更新
+    - cron: '0 0,10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cpu-price-update
+  cancel-in-progress: false
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch latest CPU prices
+        run: node scripts/update-prices.mjs
+
+      - name: Commit and push updated price data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/prices_latest.json data/history.json public/data/prices_latest.json public/data/history.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update CPU prices ($(TZ=Asia/Tokyo date +'%Y-%m-%d %H:%M JST'))"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          else
+            echo "No price changes detected."
+          fi

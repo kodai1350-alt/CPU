@@ -1,0 +1,10 @@
+{
+  "name": "cpu-price-bench-tracker",
+  "version": "1.0.0",
+  "description": "日本主要11ショップのCPU実売最安値・ポイント実質価格・価格履歴とPassMark/Cinebench性能・世代を比較するWebアプリ",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "update-prices": "node scripts/update-prices.mjs"
+  }
+}

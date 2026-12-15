@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CPU価格・性能比較 | 国内11ショップ最安とPassMark / Cinebenchスコア</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <h1 class="brand-title">CPU価格・性能比較</h1>
+        <p class="brand-sub">国内11ショップの新品在庫最安とPassMark / Cinebench（R23 / 2024 / R20 / R15）スコア</p>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="segmented" role="group" aria-label="価格表示モード">
+          <button id="modeTaxBtn" class="seg-btn active" type="button">税込価格</button>
+          <button id="modeEffBtn" class="seg-btn" type="button">実質価格（ポイント込）</button>
+        </div>
+
+        <button id="openPointsBtn" class="btn btn-ghost" type="button" title="ショップ別ポイント還元率を設定">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>
+          <span>ポイント設定</span>
+        </button>
+
+        <button id="refreshBtn" class="btn btn-primary" type="button" title="11ショップから最新価格を再取得">
+          <svg class="ico refresh-icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+          <span id="refreshBtnText">価格を更新</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Status Strip -->
+    <div id="statusBar" class="status-bar">
+      <div class="container status-bar-inner">
+        <div class="status-left">
+          <span id="statusDot" class="status-dot"></span>
+          <span id="statusText">読み込み中...</span>
+        </div>
+        <div class="status-right">
+          <span id="lastUpdatedBadge" class="status-meta">更新日: --</span>
+          <span class="status-sep" aria-hidden="true">/</span>
+          <span id="sourceModeBadge" class="status-meta">ローカル実行</span>
+        </div>
+      </div>
+      <div id="progressTrack" class="progress-track hidden">
+        <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Summary Strip: 1 Primary Highlight + 3 Line-Divided Secondary Metrics -->
+    <section class="summary-strip" aria-label="本日のサマリー">
+      <div class="summary-hero">
+        <div class="summary-label">今日のコスパ最安</div>
+        <div class="summary-hero-name" id="kpiBestValueName">--</div>
+        <div class="summary-hero-meta" id="kpiBestValueMeta">--</div>
+      </div>
+
+      <div class="summary-metrics">
+        <div class="summary-metric">
+          <div class="summary-label">新品在庫あり / 表示中</div>
+          <div class="summary-value"><span id="kpiPriced">--</span><span class="summary-unit"> / <span id="kpiShown">--</span> 機種</span></div>
+        </div>
+        <div class="summary-metric">
+          <div class="summary-label">セール / 過去最安</div>
+          <div class="summary-value"><span id="kpiSaleCount">0</span><span class="summary-unit"> 件</span><span class="summary-slash">/</span><span id="kpiAtlCount">0</span><span class="summary-unit"> 件</span></div>
+        </div>
+        <div class="summary-metric">
+          <div class="summary-label">集計対象ショップ</div>
+          <div class="summary-value"><span id="kpiActiveShops">11</span><span class="summary-unit"> / 11 店舗</span></div>
+          <div class="summary-sub" id="kpiPriceModeDesc">税込価格基準</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="section-box filter-panel" aria-label="絞り込みとベンチマーク設定">
+      <div class="control-row top-controls">
+        <div class="control-block">
+          <div class="control-label-row">
+            <span class="control-label">ベンチマーク（メイン: PassMark / サブ: Cinebench）</span>
+            <div class="segmented segmented-sm is-disabled" id="cbScopeGroup" role="group" aria-label="Cinebench マルチ / シングル / 総合切替">
+              <button type="button" class="seg-btn active" data-scope="m">マルチ</button>
+              <button type="button" class="seg-btn" data-scope="s">シングル</button>
+              <button type="button" class="seg-btn" data-scope="avg" title="シングル・マルチのバランス総合スコア（相乗平均 √(マルチ×シングル)）">総合</button>
+            </div>
+          </div>
+          <div class="pill-group" id="benchGroup" role="radiogroup" aria-label="ベンチマーク">
+            <button type="button" class="pill pill-bench active" data-bench-ver="pm">PassMark</button>
+            <button type="button" class="pill pill-bench" data-bench-ver="cb23">CB R23</button>
+            <button type="button" class="pill pill-bench" data-bench-ver="cb24">CB 2024</button>
+            <button type="button" class="pill pill-bench" data-bench-ver="cb20">CB R20</button>
+            <button type="button" class="pill pill-bench" data-bench-ver="cb15">CB R15</button>
+          </div>
+        </div>
+
+        <div class="control-block search-block">
+          <div class="control-label">キーワード検索（スペースでOR検索）</div>
+          <div class="search-wrap">
+            <input id="searchInput" type="search" autocomplete="off" aria-label="キーワード検索" />
+            <button id="clearFiltersBtn" type="button" class="btn btn-subtle">リセット</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile collapsible toggle for detailed filters -->
+      <button type="button" id="mobileFilterToggleBtn" class="mobile-filter-toggle" aria-expanded="false" aria-controls="advancedFiltersWrap">
+        <span class="mobile-filter-toggle-left">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+          <span>詳細絞り込み（シリーズ・予算・ソケット・コア数・ショップ）</span>
+          <span id="mobileActiveFilterBadge" class="mobile-filter-badge hidden">0</span>
+        </span>
+        <svg id="mobileFilterArrow" class="ico chevron-ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+
+      <div id="advancedFiltersWrap" class="advanced-filters-wrap">
+        <!-- Manufacturer & Generation / Series -->
+        <div class="control-block">
+          <div class="control-label-row">
+            <span class="control-label">メーカー・世代 / シリーズ</span>
+            <div class="inline-checks">
+              <label class="toggle-check">
+                <input type="checkbox" id="inStockOnlyCheck" />
+                <span>在庫ありのみ</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="series-groups">
+            <div class="series-group series-group-intel">
+              <button type="button" class="vendor-btn vendor-intel" data-vendor="intel" title="Intelのみで絞り込み">Intel</button>
+              <div class="pill-group" id="intelSeriesGroup">
+                <button type="button" class="pill pill-intel" data-series="ultra200">Core Ultra 200S</button>
+                <button type="button" class="pill pill-intel" data-series="gen14">第14世代</button>
+                <button type="button" class="pill pill-intel" data-series="gen13">第13世代</button>
+                <button type="button" class="pill pill-intel" data-series="gen12">第12世代</button>
+                <button type="button" class="pill pill-intel" data-series="gen11">第11世代</button>
+                <button type="button" class="pill pill-intel" data-series="gen10">第10世代</button>
+                <button type="button" class="pill pill-intel" data-series="gen9">第9世代</button>
+                <button type="button" class="pill pill-intel" data-series="gen8">第8世代</button>
+                <button type="button" class="pill pill-intel" data-series="intel_old">第7世代以前</button>
+                <button type="button" class="pill pill-pro" data-series="xeon">Xeon</button>
+              </div>
+            </div>
+
+            <div class="series-group series-group-amd">
+              <button type="button" class="vendor-btn vendor-amd" data-vendor="amd" title="AMDのみで絞り込み">AMD</button>
+              <div class="pill-group" id="amdSeriesGroup">
+                <button type="button" class="pill pill-amd" data-series="ryzen9000">Ryzen 9000</button>
+                <button type="button" class="pill pill-amd" data-series="ryzen8000">Ryzen 8000</button>
+                <button type="button" class="pill pill-amd" data-series="ryzen7000">Ryzen 7000</button>
+                <button type="button" class="pill pill-amd" data-series="ryzen5000">Ryzen 5000</button>
+                <button type="button" class="pill pill-amd" data-series="ryzen4000">Ryzen 4000</button>
+                <button type="button" class="pill pill-amd" data-series="ryzen3000">Ryzen 3000</button>
+                <button type="button" class="pill pill-amd" data-series="ryzen2000">Ryzen 2000</button>
+                <button type="button" class="pill pill-amd" data-series="ryzen1000">Ryzen 1000</button>
+                <button type="button" class="pill pill-pro" data-series="ripper">Threadripper</button>
+                <button type="button" class="pill pill-amd" data-series="amd_old">FX / Athlon・他</button>
+              </div>
+            </div>
+
+            <div class="series-group series-group-apple">
+              <button type="button" class="vendor-btn vendor-apple" data-vendor="apple" title="Appleのみで絞り込み">Apple</button>
+              <div class="pill-group" id="appleSeriesGroup">
+                <button type="button" class="pill pill-apple" data-series="apple">Apple Silicon (Mシリーズ)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Budget (Min ~ Max) + Socket (Multi-select) -->
+        <div class="control-row dual-controls">
+          <div class="control-block">
+            <div class="control-label-row">
+              <span class="control-label">予算（円以上 〜 円以下）</span>
+              <span id="budgetReadout" class="budget-readout">指定なし</span>
+            </div>
+            <div class="budget-controls">
+              <div class="budget-range-inputs">
+                <label class="budget-input-box">
+                  <input id="budgetMinInput" class="budget-input" type="number" inputmode="numeric" min="0" step="1000" aria-label="予算下限（円以上）" />
+                  <span>円以上</span>
+                </label>
+                <span class="budget-tilde" aria-hidden="true">〜</span>
+                <label class="budget-input-box">
+                  <input id="budgetMaxInput" class="budget-input" type="number" inputmode="numeric" min="0" step="1000" aria-label="予算上限（円以下）" />
+                  <span>円以下</span>
+                </label>
+              </div>
+              <div class="pill-group" id="budgetPresetGroup">
+                <button type="button" class="pill pill-sm active" data-min="0" data-max="0">指定なし</button>
+                <button type="button" class="pill pill-sm" data-min="0" data-max="20000">〜2万円</button>
+                <button type="button" class="pill pill-sm" data-min="20000" data-max="40000">2〜4万円</button>
+                <button type="button" class="pill pill-sm" data-min="40000" data-max="70000">4〜7万円</button>
+                <button type="button" class="pill pill-sm" data-min="70000" data-max="100000">7〜10万円</button>
+                <button type="button" class="pill pill-sm" data-min="100000" data-max="0">10万円以上</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">ソケット（複数選択可）</div>
+            <div class="pill-group" id="socketGroup"></div>
+          </div>
+        </div>
+
+        <!-- Core Count (Multi-select) + iGPU -->
+        <div class="control-row dual-controls">
+          <div class="control-block">
+            <div class="control-label">コア数（複数選択可）</div>
+            <div class="pill-group" id="coreGroup"></div>
+          </div>
+
+          <div class="control-block">
+            <div class="control-label">内蔵GPU（グラフィックス）</div>
+            <div class="pill-group" id="igpuGroup">
+              <button type="button" class="pill pill-sm active" data-igpu="all">すべて</button>
+              <button type="button" class="pill pill-sm" data-igpu="yes">あり（映像出力可）</button>
+              <button type="button" class="pill pill-sm" data-igpu="no">なし（Fモデル等）</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shops ON/OFF -->
+        <div class="control-block shop-filter-block">
+          <div class="control-label-row">
+            <span class="control-label">対象ショップ</span>
+            <div class="shop-bulk-btns">
+              <button type="button" id="shopsAllOnBtn" class="mini-link">全選択</button>
+              <button type="button" id="shopsPcSpecialtyBtn" class="mini-link">PC専門店のみ</button>
+              <button type="button" id="shopsMassRetailBtn" class="mini-link">家電量販・Amazon</button>
+            </div>
+          </div>
+          <div id="shopFilterGroup" class="pill-group shop-pills"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Comparison Table -->
+    <section class="section-box table-panel" aria-label="CPU性能・価格比較表">
+      <div class="table-toolbar">
+        <div class="table-toolbar-left">
+          <span id="tableCountText" class="table-count">0 機種</span>
+          <span id="pinnedStatusWrap" class="pinned-status-wrap hidden">
+            <span id="pinnedCountText" class="pinned-count-tag">行固定: 0機種</span>
+            <button type="button" id="clearAllPinsBtn" class="mini-link">行固定を解除</button>
+          </span>
+          <span id="pinnedColsStatusWrap" class="pinned-status-wrap hidden">
+            <span id="pinnedColsCountText" class="pinned-col-tag">列固定: 0列</span>
+            <button type="button" id="clearAllColPinsBtn" class="mini-link">列固定を解除</button>
+          </span>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table class="cpu-table" id="cpuTable">
+          <thead id="cpuTableHead">
+            <tr>
+              <th class="col-pin">固定</th>
+              <th class="col-compare">比較</th>
+              <th class="col-name sticky-col sortable" data-sort="name">CPU名称 <span class="sort-ind"></span></th>
+              <th class="col-gen sortable" data-sort="gen">世代 <span class="sort-ind"></span></th>
+              <th class="col-bench sortable sorted-desc" data-sort="bench">PassMark <span class="sort-ind">▼</span></th>
+              <th class="col-price sortable" data-sort="price">税込最安 <span class="sort-ind"></span></th>
+              <th class="col-cospa sortable" data-sort="cospa">コスパ <span class="sort-ind"></span></th>
+              <th class="col-socket sortable" data-sort="socket">ソケット <span class="sort-ind"></span></th>
+              <th class="col-cores sortable" data-sort="cores">コア/スレッド <span class="sort-ind"></span></th>
+              <th class="col-clock sortable" data-sort="clock">クロック <span class="sort-ind"></span></th>
+              <th class="col-l3 sortable" data-sort="l3">L3 <span class="sort-ind"></span></th>
+              <th class="col-tdp sortable" data-sort="tdp">TDP <span class="sort-ind"></span></th>
+              <th class="col-igpu sortable" data-sort="igpu">内蔵GPU <span class="sort-ind"></span></th>
+              <th class="col-eff sortable" data-sort="eff">電力効率 <span class="sort-ind"></span></th>
+              <th class="col-expand">店舗一覧</th>
+            </tr>
+          </thead>
+          <tbody id="cpuTableBody">
+            <tr>
+              <td colspan="15" class="empty-cell">データを読み込んでいます...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Reference Accordions -->
+    <section class="accordions" aria-label="指標の補足">
+      <details class="accordion">
+        <summary>各項目の計算式とベンチマークの目安</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>Cinebench 2024</strong>：Redshiftレンダリングエンジンを採用した現行ベンチマーク。R23とはスコアの桁数が異なります。</li>
+            <li><strong>Cinebench R23 / R20 / R15</strong>：従来のCinema 4Dエンジン系定番ベンチマーク（Maxon公式版は R15 → R20 → R23 → 2024 の順で、R21/R22は存在しません）。バージョンごとに基準が異なるため同一バージョン内で比較してください。</li>
+            <li><strong>マルチ / シングル / 総合</strong>：マルチは動画編集・3Dレンダリング等の全コア性能、シングルはゲームや普段の応答性に直結する1コア性能、<strong>総合</strong>は両者を50:50の重みでバランス評価する相乗平均（<code>√(マルチ × シングル)</code>）です。</li>
+            <li><strong>PassMark</strong>：幅広い演算をまとめた総合指標。Cinebench未計測の旧世代・ワークステーションCPUも含めほぼ全機種を比較できます。</li>
+            <li><strong>コスパ</strong>：<code>選択ベンチマークスコア ÷ 当日最安価格 × 1,000</code></li>
+            <li><strong>電力効率</strong>：<code>選択ベンチマークスコア ÷ TDP(W)</code></li>
+            <li><strong>実質価格</strong>：税込価格からポイント還元額（明記がない店舗は「ポイント設定」の還元率で算出）を差し引いた金額。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>世代・ソケットの選び方</summary>
+        <div class="accordion-body">
+          <ul>
+            <li><strong>AM5 (AMD)</strong>：Ryzen 9000 / 8000 / 7000シリーズ対応（DDR5専用）。長期サポートで将来の載せ替えに強い最新プラットフォーム。</li>
+            <li><strong>AM4 (AMD)</strong>：Ryzen 5000 / 4000 / 3000シリーズ対応（DDR4）。安価に構成でき、既存マザーボードの延命に最適。</li>
+            <li><strong>LGA1851 (Intel)</strong>：Core Ultra 200S（Core Ultra 第2世代 / 第15世代相当）対応の最新ソケット（DDR5専用）。</li>
+            <li><strong>LGA1700 (Intel)</strong>：第14・第13・第12世代 Core対応。DDR4 / DDR5の両対応マザーボードが選べます。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="accordion">
+        <summary>対象11ショップの取得方法</summary>
+        <div class="accordion-body">
+          <ul>
+            <li>新品・在庫ありの単体CPUのみを対象とし、中古・整備済み品・BTOパソコン・マザーボードセット・お取り寄せ・販売終了品は除外しています。</li>
+            <li>ドスパラ・ヨドバシカメラ・ツクモ・ソフマップ・PCワンズ・Amazonは直接取得と価格.com集約を併用し、ビックカメラ・エディオン・Joshin・パソコン工房・アプライドは価格.comの在庫あり店舗一覧から取得しています。未ヒット店舗も各行の展開パネルから新品検索へ1クリックで移動できます。</li>
+          </ul>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <!-- Floating Compare Dock -->
+  <div id="compareDock" class="compare-dock hidden" role="region" aria-label="比較選択バー">
+    <div class="compare-dock-inner">
+      <div class="compare-dock-items" id="compareDockItems"></div>
+      <div class="compare-dock-actions">
+        <button id="clearPinsBtn" type="button" class="btn btn-subtle">解除</button>
+        <button id="openCompareModalBtn" type="button" class="btn btn-primary" disabled>並べて比較</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div id="compareModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="compareModalTitle">
+    <div class="modal-backdrop" data-close-modal="compareModal"></div>
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h2 id="compareModalTitle">選択CPUの横並び比較</h2>
+        <button type="button" class="modal-close" data-close-modal="compareModal" aria-label="閉じる">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="compareModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Point Rate Customization Modal -->
+  <div id="pointsModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="pointsModalTitle">
+    <div class="modal-backdrop" data-close-modal="pointsModal"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="pointsModalTitle">ショップ別ポイント還元率</h2>
+        <button type="button" class="modal-close" data-close-modal="pointsModal" aria-label="閉じる">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-desc">
+          各ショップの還元率を設定すると、実質価格とコスパが再計算されます。設定はこのブラウザに保存されます。
+        </p>
+        <div id="pointRateList" class="point-rate-list"></div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="resetPointRatesBtn" class="btn btn-subtle">初期値に戻す</button>
+        <button type="button" id="savePointRatesBtn" class="btn btn-primary">適用</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>CPU価格・性能比較（国内11ショップ新品在庫集計）</p>
+      <p class="footer-note">価格・在庫・ポイント還元は取得時点の情報です。購入前に各販売店の商品ページで最新条件をご確認ください。</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
