@@ -159,7 +159,7 @@
         "minTaxShop": "amazon",
         "minEffPrice": 156174,
         "minEffShop": "amazon",
-        "shopCount": 6
+        "shopCount": 7
       }
     ],
     "ryzen-9-9950x3d": [
@@ -177,7 +177,7 @@
         "minTaxShop": "amazon",
         "minEffPrice": 109209,
         "minEffShop": "amazon",
-        "shopCount": 8
+        "shopCount": 9
       }
     ],
     "core-ultra-7-270k-plus": [
@@ -191,8 +191,8 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 53780,
-        "minTaxShop": "dospara",
+        "minTaxPrice": 53536,
+        "minTaxShop": "amazon",
         "minEffPrice": 48402,
         "minEffShop": "sofmap",
         "shopCount": 10
@@ -210,7 +210,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 84280,
-        "minTaxShop": "dospara",
+        "minTaxShop": "amazon",
         "minEffPrice": 83437,
         "minEffShop": "amazon",
         "shopCount": 8
@@ -247,9 +247,9 @@
         "date": "2026-12-16",
         "minTaxPrice": 96413,
         "minTaxShop": "amazon",
-        "minEffPrice": 95449,
-        "minEffShop": "amazon",
-        "shopCount": 6
+        "minEffPrice": 93134,
+        "minEffShop": "biccamera",
+        "shopCount": 8
       }
     ],
     "ryzen-9-7950x": [
@@ -371,9 +371,9 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 50688,
+        "minTaxPrice": 50556,
         "minTaxShop": "amazon",
-        "minEffPrice": 50181,
+        "minEffPrice": 50050,
         "minEffShop": "amazon",
         "shopCount": 3
       }
@@ -444,7 +444,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 61980,
-        "minTaxShop": "dospara",
+        "minTaxShop": "pcones",
         "minEffPrice": 61360,
         "minEffShop": "pcones",
         "shopCount": 5
@@ -465,7 +465,7 @@
         "minTaxShop": "pckoubou",
         "minEffPrice": 35268,
         "minEffShop": "tsukumo",
-        "shopCount": 7
+        "shopCount": 8
       }
     ],
     "core-i7-14700k": [
@@ -641,9 +641,9 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 99273,
+        "minTaxPrice": 99271,
         "minTaxShop": "amazon",
-        "minEffPrice": 98280,
+        "minEffPrice": 98278,
         "minEffShop": "amazon",
         "shopCount": 2
       }
@@ -677,9 +677,9 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 65657,
+        "minTaxPrice": 64950,
         "minTaxShop": "amazon",
-        "minEffPrice": 65000,
+        "minEffPrice": 64300,
         "minEffShop": "amazon",
         "shopCount": 1
       }
@@ -803,7 +803,7 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 75297,
+        "minTaxPrice": 73464,
         "minTaxShop": "amazon",
         "minEffPrice": 69189,
         "minEffShop": "biccamera",
@@ -858,7 +858,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 46880,
-        "minTaxShop": "tsukumo",
+        "minTaxShop": "sofmap",
         "minEffPrice": 42192,
         "minEffShop": "sofmap",
         "shopCount": 7
@@ -911,9 +911,9 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 45135,
+        "minTaxPrice": 44189,
         "minTaxShop": "amazon",
-        "minEffPrice": 44684,
+        "minEffPrice": 43747,
         "minEffShop": "amazon",
         "shopCount": 3
       }
@@ -1091,9 +1091,9 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 51590,
+        "minTaxPrice": 51107,
         "minTaxShop": "amazon",
-        "minEffPrice": 51074,
+        "minEffPrice": 50596,
         "minEffShop": "amazon",
         "shopCount": 4
       }
@@ -1109,10 +1109,10 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 30890,
-        "minTaxShop": "tsukumo",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
         "minEffPrice": 30581,
-        "minEffShop": "tsukumo",
+        "minEffShop": "sofmap",
         "shopCount": 10
       }
     ],
@@ -1127,9 +1127,9 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 31313,
+        "minTaxPrice": 31000,
         "minTaxShop": "amazon",
-        "minEffPrice": 31000,
+        "minEffPrice": 30690,
         "minEffShop": "amazon",
         "shopCount": 6
       }
@@ -1164,7 +1164,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 25280,
-        "minTaxShop": "amazon",
+        "minTaxShop": "tsukumo",
         "minEffPrice": 25019,
         "minEffShop": "amazon",
         "shopCount": 7
@@ -1235,9 +1235,9 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 35313,
+        "minTaxPrice": 34009,
         "minTaxShop": "amazon",
-        "minEffPrice": 34960,
+        "minEffPrice": 33669,
         "minEffShop": "amazon",
         "shopCount": 9
       }
@@ -1273,9 +1273,9 @@
         "date": "2026-12-16",
         "minTaxPrice": 36980,
         "minTaxShop": "amazon",
-        "minEffPrice": 36610,
-        "minEffShop": "amazon",
-        "shopCount": 5
+        "minEffPrice": 35100,
+        "minEffShop": "biccamera",
+        "shopCount": 8
       }
     ],
     "ryzen-5-9500f": [
@@ -1293,7 +1293,7 @@
         "minTaxShop": "amazon",
         "minEffPrice": 31954,
         "minEffShop": "biccamera",
-        "shopCount": 4
+        "shopCount": 5
       }
     ],
     "core-i5-12600kf": [
@@ -1343,7 +1343,7 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 55086,
+        "minTaxPrice": 54743,
         "minTaxShop": "amazon",
         "minEffPrice": 50850,
         "minEffShop": "sofmap",
@@ -1434,9 +1434,9 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 24800,
-        "minTaxShop": "amazon",
+        "minTaxShop": "joshin",
         "minEffPrice": 24552,
-        "minEffShop": "amazon",
+        "minEffShop": "joshin",
         "shopCount": 5
       }
     ],
@@ -1687,7 +1687,7 @@
         "date": "2026-12-16",
         "minTaxPrice": 38442,
         "minTaxShop": "amazon",
-        "minEffPrice": 37673,
+        "minEffPrice": 37214,
         "minEffShop": "amazon",
         "shopCount": 1
       }
@@ -1703,9 +1703,9 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 45548,
+        "minTaxPrice": 45520,
         "minTaxShop": "amazon",
-        "minEffPrice": 45093,
+        "minEffPrice": 45065,
         "minEffShop": "amazon",
         "shopCount": 1
       }
@@ -1776,7 +1776,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 16980,
-        "minTaxShop": "tsukumo",
+        "minTaxShop": "dospara",
         "minEffPrice": 15282,
         "minEffShop": "sofmap",
         "shopCount": 8
@@ -1811,7 +1811,7 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 22980,
+        "minTaxPrice": 21480,
         "minTaxShop": "amazon",
         "minEffPrice": 21132,
         "minEffShop": "biccamera",
@@ -1956,7 +1956,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 15480,
-        "minTaxShop": "tsukumo",
+        "minTaxShop": "dospara",
         "minEffPrice": 15318,
         "minEffShop": "yodobashi",
         "shopCount": 5
@@ -1974,7 +1974,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 21270,
-        "minTaxShop": "tsukumo",
+        "minTaxShop": "dospara",
         "minEffPrice": 21057,
         "minEffShop": "tsukumo",
         "shopCount": 7
@@ -2118,7 +2118,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 10848,
-        "minTaxShop": "tsukumo",
+        "minTaxShop": "pckoubou",
         "minEffPrice": 10740,
         "minEffShop": "tsukumo",
         "shopCount": 4
@@ -2265,9 +2265,9 @@
     "core-i3-10105f": [
       {
         "date": "2026-12-16",
-        "minTaxPrice": 41560,
+        "minTaxPrice": 40418,
         "minTaxShop": "amazon",
-        "minEffPrice": 41144,
+        "minEffPrice": 38397,
         "minEffShop": "amazon",
         "shopCount": 1
       }
@@ -2321,7 +2321,17 @@
         "minEffShop": "amazon",
         "shopCount": 1
       }
+    ],
+    "core-i9-12900f": [
+      {
+        "date": "2026-12-16",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      }
     ]
   },
-  "updatedAt": "2026-12-15T15:15:13.884Z"
+  "updatedAt": "2026-12-16T10:33:34.607Z"
 }
