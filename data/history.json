@@ -733,9 +733,9 @@
       },
       {
         "date": "2026-12-23",
-        "minTaxPrice": 115800,
+        "minTaxPrice": 115789,
         "minTaxShop": "amazon",
-        "minEffPrice": 114642,
+        "minEffPrice": 114631,
         "minEffShop": "amazon",
         "shopCount": 9
       }
@@ -883,7 +883,7 @@
         "date": "2026-12-23",
         "minTaxPrice": 91961,
         "minTaxShop": "amazon",
-        "minEffPrice": 91041,
+        "minEffPrice": 87363,
         "minEffShop": "amazon",
         "shopCount": 7
       }
@@ -1891,9 +1891,9 @@
         "date": "2026-12-23",
         "minTaxPrice": 32979,
         "minTaxShop": "amazon",
-        "minEffPrice": 32649,
+        "minEffPrice": 32356,
         "minEffShop": "amazon",
-        "shopCount": 9
+        "shopCount": 10
       }
     ],
     "ryzen-9-7900x": [
@@ -2259,11 +2259,11 @@
       },
       {
         "date": "2026-12-23",
-        "minTaxPrice": 58800,
-        "minTaxShop": "amazon",
-        "minEffPrice": 58212,
-        "minEffShop": "amazon",
-        "shopCount": 4
+        "minTaxPrice": 54980,
+        "minTaxShop": "pckoubou",
+        "minEffPrice": 54731,
+        "minEffShop": "pckoubou",
+        "shopCount": 5
       }
     ],
     "core-ultra-7-265": [
@@ -3517,10 +3517,10 @@
       },
       {
         "date": "2026-12-23",
-        "minTaxPrice": 43990,
-        "minTaxShop": "pcones",
-        "minEffPrice": 42570,
-        "minEffShop": "yodobashi",
+        "minTaxPrice": 42316,
+        "minTaxShop": "amazon",
+        "minEffPrice": 41893,
+        "minEffShop": "amazon",
         "shopCount": 3
       }
     ],
@@ -4331,9 +4331,9 @@
       },
       {
         "date": "2026-12-23",
-        "minTaxPrice": 48078,
+        "minTaxPrice": 47945,
         "minTaxShop": "amazon",
-        "minEffPrice": 47597,
+        "minEffPrice": 47466,
         "minEffShop": "amazon",
         "shopCount": 4
       }
@@ -6797,11 +6797,11 @@
       },
       {
         "date": "2026-12-23",
-        "minTaxPrice": 24640,
-        "minTaxShop": "joshin",
+        "minTaxPrice": 22750,
+        "minTaxShop": "amazon",
         "minEffPrice": 22176,
         "minEffShop": "biccamera",
-        "shopCount": 5
+        "shopCount": 7
       }
     ],
     "ryzen-5-5500f": [
@@ -8605,5 +8605,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-22T17:18:56.004Z"
+  "updatedAt": "2026-12-23T03:59:09.563Z"
 }
