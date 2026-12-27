@@ -94,9 +94,14 @@ function parseKakakuItemShopTable(html, itemUrl, itemTitle) {
       block.match(/class="p-priceList_shopName[^"]*"[^>]*>([\s\S]*?)<\/a>/i) ||
       block.match(/<h3[^>]*>([\s\S]*?)<\/h3>/i) ||
       block.match(/p-priceList_data-shop[^>]*>([\s\S]{0,400})<\/div>/i);
-    const rawShopName = shopM ? stripTags(shopM[1]) : '';
-    const shopId = mapRawShopNameToId(rawShopName);
-    if (!shopId) continue;
+    const rawShopName = (shopM ? stripTags(shopM[1]) : '')
+      .replace(/(?:ショップの売り場へ行く|店舗情報|クチコミ|評価).*$/i, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 32);
+    if (!rawShopName) continue;
+    const mappedId = mapRawShopNameToId(rawShopName);
+    const shopId = mappedId || 'kakaku_other';
 
     const btnM = block.match(/class="p-shopBtn[^"]*"[^>]+href="([^"]+)"/i);
     const url = btnM ? decodeHtmlEntities(btnM[1]) : itemUrl;
@@ -107,6 +112,7 @@ function parseKakakuItemShopTable(html, itemUrl, itemTitle) {
 
     offers.push({
       shopId,
+      shopName: mappedId ? null : rawShopName,
       rawShopName,
       title: itemTitle,
       priceYen,
@@ -123,6 +129,7 @@ function parseKakakuItemShopTable(html, itemUrl, itemTitle) {
 const KAKAKU_CPU_LIST_URLS = [
   // Popular / active CPUs across all new series
   'https://kakaku.com/pc/cpu/itemlist.aspx?pdf_se=2&pdf_so=e2',
+  'https://kakaku.com/pc/cpu/itemlist.aspx?pdf_se=2&pdf_so=e2&pdf_pg=2',
   // Intel generations (pdf_Spec103)
   'https://kakaku.com/pc/cpu/itemlist.aspx?pdf_Spec103=15&pdf_se=2&pdf_so=p1', // Core Ultra 200S
   'https://kakaku.com/pc/cpu/itemlist.aspx?pdf_Spec103=14&pdf_se=2&pdf_so=p1', // 14th Gen
@@ -204,13 +211,13 @@ export async function fetchKakaku(matchCpu, onLog = () => {}) {
       if (seenUrl.has(it.itemUrl)) continue;
       seenUrl.add(it.itemUrl);
       uniqueItems.push(it);
-      if (uniqueItems.length >= 180) break;
+      if (uniqueItems.length >= 240) break;
     }
-    if (uniqueItems.length >= 180) break;
+    if (uniqueItems.length >= 240) break;
   }
 
-  onLog(`価格.com: 上位 ${uniqueItems.length} 商品のショップ別在庫・価格表を検証中...`);
-  await mapPool(uniqueItems, 8, async (it) => {
+  onLog(`価格.com: 上位 ${uniqueItems.length} 商品の全掲載ショップ在庫・価格表を検証中...`);
+  await mapPool(uniqueItems, 10, async (it) => {
     const html = await fetchHtml(it.itemUrl, { charset: 'shift_jis', timeoutMs: 10000 });
     const shopOffers = parseKakakuItemShopTable(html, it.itemUrl, it.title);
     for (const o of shopOffers) {

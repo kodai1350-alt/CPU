@@ -97,6 +97,15 @@ export const SHOPS = [
     defaultPointRate: 10,
     directFetch: true,
     searchUrl: (q) => `https://www.yodobashi.com/category/19531/252001/252012/?word=${encodeURIComponent(q)}`
+  },
+  {
+    id: 'kakaku_other',
+    name: '価格.com掲載店（その他）',
+    shortName: '価格.com他',
+    color: '#059669',
+    defaultPointRate: 0,
+    directFetch: false,
+    searchUrl: (q) => `https://kakaku.com/search_results/${encodeURIComponent(q)}/`
   }
 ];
 

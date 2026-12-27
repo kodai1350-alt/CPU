@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CPU価格・性能比較 | 国内11ショップ最安とPassMark / Cinebenchスコア</title>
+  <title>CPU価格・性能比較 | 価格.com全店＋主要11店最安とPassMark / Cinebenchスコア</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -15,7 +15,7 @@
     <div class="container topbar-inner">
       <div class="brand">
         <h1 class="brand-title">CPU価格・性能比較</h1>
-        <p class="brand-sub">国内11ショップの新品在庫最安とPassMark / Cinebench（R23 / 2024 / R20 / R15）スコア</p>
+        <p class="brand-sub">価格.com掲載全店＋主要11ショップの新品在庫最安とPassMark / Cinebench（R23 / 2024 / R20 / R15）スコア</p>
       </div>
 
       <div class="topbar-actions">
@@ -75,7 +75,7 @@
         </div>
         <div class="summary-metric">
           <div class="summary-label">集計対象ショップ</div>
-          <div class="summary-value"><span id="kpiActiveShops">11</span><span class="summary-unit"> / 11 店舗</span></div>
+          <div class="summary-value"><span id="kpiActiveShops">主要11店＋価格.com</span></div>
           <div class="summary-sub" id="kpiPriceModeDesc">税込価格基準</div>
         </div>
       </div>
@@ -234,7 +234,8 @@
           <div class="control-label-row">
             <span class="control-label">対象ショップ</span>
             <div class="shop-bulk-btns">
-              <button type="button" id="shopsAllOnBtn" class="mini-link">全選択</button>
+              <button type="button" id="shopsAllOnBtn" class="mini-link">全選択（価格.com含む）</button>
+              <button type="button" id="shopsMajor11Btn" class="mini-link">主要11店のみ</button>
               <button type="button" id="shopsPcSpecialtyBtn" class="mini-link">PC専門店のみ</button>
               <button type="button" id="shopsMassRetailBtn" class="mini-link">家電量販・Amazon</button>
             </div>
@@ -320,11 +321,11 @@
       </details>
 
       <details class="accordion">
-        <summary>対象11ショップの取得方法</summary>
+        <summary>対象ショップと価格の取得方法</summary>
         <div class="accordion-body">
           <ul>
-            <li>新品・在庫ありの単体CPUのみを対象とし、中古・整備済み品・BTOパソコン・マザーボードセット・お取り寄せ・販売終了品は除外しています。</li>
-            <li>ドスパラ・ヨドバシカメラ・ツクモ・ソフマップ・PCワンズ・Amazonは直接取得と価格.com集約を併用し、ビックカメラ・エディオン・Joshin・パソコン工房・アプライドは価格.comの在庫あり店舗一覧から取得しています。未ヒット店舗も各行の展開パネルから新品検索へ1クリックで移動できます。</li>
+            <li>新品・在庫ありの単体CPUのみを対象とし、中古・整備済み品・BTOパソコン・マザーボードセット・問合せ・お取り寄せ・販売終了品は除外しています。</li>
+            <li>主要11ショップ（Amazon / パソコン工房 / ドスパラ / PCワンズ / Joshin / ビックカメラ / ソフマップ / エディオン / ツクモ / アプライド / ヨドバシカメラ）に加え、<strong>価格.comに掲載されている全ショップの新品・在庫あり最安価格</strong>を自動集計しています（対象ショップ欄から「主要11店のみ」への絞り込みも可能です）。</li>
           </ul>
         </div>
       </details>
