@@ -223,6 +223,86 @@
         "minTaxShop": "amazon",
         "minEffPrice": 156174,
         "minEffShop": "amazon",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 159252,
+        "minTaxShop": "amazon",
+        "minEffPrice": 157659,
+        "minEffShop": "amazon",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 159252,
+        "minTaxShop": "amazon",
+        "minEffPrice": 157659,
+        "minEffShop": "amazon",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 159058,
+        "minTaxShop": "amazon",
+        "minEffPrice": 157467,
+        "minEffShop": "amazon",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 159058,
+        "minTaxShop": "amazon",
+        "minEffPrice": 157467,
+        "minEffShop": "amazon",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 159248,
+        "minTaxShop": "amazon",
+        "minEffPrice": 157656,
+        "minEffShop": "amazon",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 159248,
+        "minTaxShop": "amazon",
+        "minEffPrice": 157656,
+        "minEffShop": "amazon",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 160944,
+        "minTaxShop": "amazon",
+        "minEffPrice": 159335,
+        "minEffShop": "amazon",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 160944,
+        "minTaxShop": "amazon",
+        "minEffPrice": 159335,
+        "minEffShop": "amazon",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 160944,
+        "minTaxShop": "amazon",
+        "minEffPrice": 159335,
+        "minEffShop": "amazon",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 160944,
+        "minTaxShop": "amazon",
+        "minEffPrice": 159335,
+        "minEffShop": "amazon",
         "shopCount": 6
       },
       {
@@ -249,6 +329,70 @@
         "minTaxShop": "amazon",
         "minEffPrice": 109209,
         "minEffShop": "amazon",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 121298,
+        "minTaxShop": "amazon",
+        "minEffPrice": 118422,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 121298,
+        "minTaxShop": "amazon",
+        "minEffPrice": 118422,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 115800,
+        "minTaxShop": "joshin",
+        "minEffPrice": 114642,
+        "minEffShop": "joshin",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 115800,
+        "minTaxShop": "joshin",
+        "minEffPrice": 104220,
+        "minEffShop": "sofmap",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 115800,
+        "minTaxShop": "joshin",
+        "minEffPrice": 104220,
+        "minEffShop": "sofmap",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 115800,
+        "minTaxShop": "amazon",
+        "minEffPrice": 114642,
+        "minEffShop": "amazon",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 115789,
+        "minTaxShop": "amazon",
+        "minEffPrice": 114631,
+        "minEffShop": "amazon",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 115800,
+        "minTaxShop": "amazon",
+        "minEffPrice": 114642,
+        "minEffShop": "amazon",
         "shopCount": 8
       },
       {
@@ -271,6 +415,94 @@
       },
       {
         "date": "2026-12-16",
+        "minTaxPrice": 53536,
+        "minTaxShop": "amazon",
+        "minEffPrice": 48402,
+        "minEffShop": "sofmap",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 53780,
+        "minTaxShop": "dospara",
+        "minEffPrice": 53242,
+        "minEffShop": "tsukumo",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 53536,
+        "minTaxShop": "amazon",
+        "minEffPrice": 48402,
+        "minEffShop": "sofmap",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 53780,
+        "minTaxShop": "dospara",
+        "minEffPrice": 48402,
+        "minEffShop": "sofmap",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 53780,
+        "minTaxShop": "dospara",
+        "minEffPrice": 48402,
+        "minEffShop": "sofmap",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 53280,
+        "minTaxShop": "amazon",
+        "minEffPrice": 48402,
+        "minEffShop": "sofmap",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 53780,
+        "minTaxShop": "dospara",
+        "minEffPrice": 53242,
+        "minEffShop": "tsukumo",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 53780,
+        "minTaxShop": "dospara",
+        "minEffPrice": 53242,
+        "minEffShop": "tsukumo",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 53780,
+        "minTaxShop": "dospara",
+        "minEffPrice": 53242,
+        "minEffShop": "tsukumo",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 53780,
+        "minTaxShop": "dospara",
+        "minEffPrice": 53242,
+        "minEffShop": "tsukumo",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 53780,
+        "minTaxShop": "dospara",
+        "minEffPrice": 48402,
+        "minEffShop": "sofmap",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-27",
         "minTaxPrice": 53780,
         "minTaxShop": "dospara",
         "minEffPrice": 48402,
@@ -298,7 +530,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 84280,
-        "minTaxShop": "dospara",
+        "minTaxShop": "amazon",
         "minEffPrice": 83437,
         "minEffShop": "amazon",
         "shopCount": 8
@@ -351,7 +583,47 @@
         "date": "2026-12-16",
         "minTaxPrice": 96413,
         "minTaxShop": "amazon",
-        "minEffPrice": 95449,
+        "minEffPrice": 93134,
+        "minEffShop": "biccamera",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 97378,
+        "minTaxShop": "amazon",
+        "minEffPrice": 93134,
+        "minEffShop": "biccamera",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 97378,
+        "minTaxShop": "amazon",
+        "minEffPrice": 93134,
+        "minEffShop": "biccamera",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 97378,
+        "minTaxShop": "amazon",
+        "minEffPrice": 93134,
+        "minEffShop": "biccamera",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 97369,
+        "minTaxShop": "amazon",
+        "minEffPrice": 93134,
+        "minEffShop": "biccamera",
+        "shopCount": 7
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 87983,
+        "minTaxShop": "amazon",
+        "minEffPrice": 87103,
         "minEffShop": "amazon",
         "shopCount": 6
       },
@@ -531,9 +803,73 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 50688,
+        "minTaxPrice": 50556,
         "minTaxShop": "amazon",
-        "minEffPrice": 50181,
+        "minEffPrice": 50050,
+        "minEffShop": "amazon",
+        "shopCount": 3
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 50366,
+        "minTaxShop": "amazon",
+        "minEffPrice": 49862,
+        "minEffShop": "amazon",
+        "shopCount": 3
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 50110,
+        "minTaxShop": "amazon",
+        "minEffPrice": 49609,
+        "minEffShop": "amazon",
+        "shopCount": 3
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 48820,
+        "minTaxShop": "amazon",
+        "minEffPrice": 48332,
+        "minEffShop": "amazon",
+        "shopCount": 3
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 48708,
+        "minTaxShop": "amazon",
+        "minEffPrice": 48221,
+        "minEffShop": "amazon",
+        "shopCount": 3
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 48322,
+        "minTaxShop": "amazon",
+        "minEffPrice": 47839,
+        "minEffShop": "amazon",
+        "shopCount": 3
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 51950,
+        "minTaxShop": "amazon",
+        "minEffPrice": 51430,
+        "minEffShop": "amazon",
+        "shopCount": 3
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 51950,
+        "minTaxShop": "amazon",
+        "minEffPrice": 51430,
+        "minEffShop": "amazon",
+        "shopCount": 3
+      },
+      {
+        "date": "2026-12-27",
+        "minTaxPrice": 51950,
+        "minTaxShop": "amazon",
+        "minEffPrice": 51430,
         "minEffShop": "amazon",
         "shopCount": 3
       },
@@ -636,7 +972,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 61980,
-        "minTaxShop": "dospara",
+        "minTaxShop": "pcones",
         "minEffPrice": 61360,
         "minEffShop": "pcones",
         "shopCount": 5
@@ -921,9 +1257,97 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 99273,
+        "minTaxPrice": 99271,
         "minTaxShop": "amazon",
-        "minEffPrice": 98280,
+        "minEffPrice": 98278,
+        "minEffShop": "amazon",
+        "shopCount": 2
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 99271,
+        "minTaxShop": "amazon",
+        "minEffPrice": 98278,
+        "minEffShop": "amazon",
+        "shopCount": 2
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 99271,
+        "minTaxShop": "amazon",
+        "minEffPrice": 98278,
+        "minEffShop": "amazon",
+        "shopCount": 2
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 99271,
+        "minTaxShop": "amazon",
+        "minEffPrice": 98278,
+        "minEffShop": "amazon",
+        "shopCount": 2
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 99271,
+        "minTaxShop": "amazon",
+        "minEffPrice": 98278,
+        "minEffShop": "amazon",
+        "shopCount": 2
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 99271,
+        "minTaxShop": "amazon",
+        "minEffPrice": 98278,
+        "minEffShop": "amazon",
+        "shopCount": 2
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 99271,
+        "minTaxShop": "amazon",
+        "minEffPrice": 98278,
+        "minEffShop": "amazon",
+        "shopCount": 2
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 99271,
+        "minTaxShop": "amazon",
+        "minEffPrice": 98278,
+        "minEffShop": "amazon",
+        "shopCount": 2
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 99271,
+        "minTaxShop": "amazon",
+        "minEffPrice": 98278,
+        "minEffShop": "amazon",
+        "shopCount": 2
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 99271,
+        "minTaxShop": "amazon",
+        "minEffPrice": 98278,
+        "minEffShop": "amazon",
+        "shopCount": 2
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 99271,
+        "minTaxShop": "amazon",
+        "minEffPrice": 98278,
+        "minEffShop": "amazon",
+        "shopCount": 2
+      },
+      {
+        "date": "2026-12-27",
+        "minTaxPrice": 99271,
+        "minTaxShop": "amazon",
+        "minEffPrice": 98278,
         "minEffShop": "amazon",
         "shopCount": 2
       },
@@ -973,6 +1397,94 @@
       },
       {
         "date": "2026-12-16",
+        "minTaxPrice": 64950,
+        "minTaxShop": "amazon",
+        "minEffPrice": 64300,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 64950,
+        "minTaxShop": "amazon",
+        "minEffPrice": 64300,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 64950,
+        "minTaxShop": "amazon",
+        "minEffPrice": 64300,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 65657,
+        "minTaxShop": "amazon",
+        "minEffPrice": 65000,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 65657,
+        "minTaxShop": "amazon",
+        "minEffPrice": 65000,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 65657,
+        "minTaxShop": "amazon",
+        "minEffPrice": 65000,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 65657,
+        "minTaxShop": "amazon",
+        "minEffPrice": 65000,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 65657,
+        "minTaxShop": "amazon",
+        "minEffPrice": 65000,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 65657,
+        "minTaxShop": "amazon",
+        "minEffPrice": 65000,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 65657,
+        "minTaxShop": "amazon",
+        "minEffPrice": 65000,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 65657,
+        "minTaxShop": "amazon",
+        "minEffPrice": 65000,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-27",
         "minTaxPrice": 65657,
         "minTaxShop": "amazon",
         "minEffPrice": 65000,
@@ -1155,7 +1667,95 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 75297,
+        "minTaxPrice": 73464,
+        "minTaxShop": "amazon",
+        "minEffPrice": 69189,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 73438,
+        "minTaxShop": "amazon",
+        "minEffPrice": 69189,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 73418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 69189,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 73478,
+        "minTaxShop": "amazon",
+        "minEffPrice": 69189,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 73478,
+        "minTaxShop": "amazon",
+        "minEffPrice": 69189,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 73478,
+        "minTaxShop": "amazon",
+        "minEffPrice": 69189,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 74178,
+        "minTaxShop": "amazon",
+        "minEffPrice": 69189,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 72700,
+        "minTaxShop": "amazon",
+        "minEffPrice": 69189,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 74777,
+        "minTaxShop": "amazon",
+        "minEffPrice": 69189,
+        "minEffShop": "sofmap",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 74755,
+        "minTaxShop": "amazon",
+        "minEffPrice": 69189,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 74307,
+        "minTaxShop": "amazon",
+        "minEffPrice": 69189,
+        "minEffShop": "biccamera",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-27",
+        "minTaxPrice": 73978,
         "minTaxShop": "amazon",
         "minEffPrice": 69189,
         "minEffShop": "biccamera",
@@ -1234,7 +1834,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 46880,
-        "minTaxShop": "tsukumo",
+        "minTaxShop": "sofmap",
         "minEffPrice": 42192,
         "minEffShop": "sofmap",
         "shopCount": 7
@@ -1311,9 +1911,9 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 45135,
+        "minTaxPrice": 44189,
         "minTaxShop": "amazon",
-        "minEffPrice": 44684,
+        "minEffPrice": 43747,
         "minEffShop": "amazon",
         "shopCount": 3
       },
@@ -1571,9 +2171,9 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 51590,
+        "minTaxPrice": 51107,
         "minTaxShop": "amazon",
-        "minEffPrice": 51074,
+        "minEffPrice": 50596,
         "minEffShop": "amazon",
         "shopCount": 4
       },
@@ -1597,10 +2197,98 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 30890,
-        "minTaxShop": "tsukumo",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
         "minEffPrice": 30581,
-        "minEffShop": "tsukumo",
+        "minEffShop": "sofmap",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
+        "minEffPrice": 30571,
+        "minEffShop": "sofmap",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
+        "minEffPrice": 28980,
+        "minEffShop": "sofmap",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
+        "minEffPrice": 28980,
+        "minEffShop": "sofmap",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
+        "minEffPrice": 28980,
+        "minEffShop": "sofmap",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
+        "minEffPrice": 28980,
+        "minEffShop": "sofmap",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
+        "minEffPrice": 28980,
+        "minEffShop": "sofmap",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
+        "minEffPrice": 30571,
+        "minEffShop": "sofmap",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 30880,
+        "minTaxShop": "amazon",
+        "minEffPrice": 30571,
+        "minEffShop": "amazon",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
+        "minEffPrice": 30571,
+        "minEffShop": "sofmap",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
+        "minEffPrice": 30571,
+        "minEffShop": "sofmap",
+        "shopCount": 10
+      },
+      {
+        "date": "2026-12-27",
+        "minTaxPrice": 30880,
+        "minTaxShop": "dospara",
+        "minEffPrice": 30571,
+        "minEffShop": "sofmap",
         "shopCount": 10
       },
       {
@@ -1623,9 +2311,97 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 31313,
+        "minTaxPrice": 31000,
         "minTaxShop": "amazon",
-        "minEffPrice": 31000,
+        "minEffPrice": 30690,
+        "minEffShop": "amazon",
+        "shopCount": 6
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 31000,
+        "minTaxShop": "amazon",
+        "minEffPrice": 30690,
+        "minEffShop": "amazon",
+        "shopCount": 6
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 28990,
+        "minTaxShop": "amazon",
+        "minEffPrice": 28410,
+        "minEffShop": "amazon",
+        "shopCount": 6
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 28990,
+        "minTaxShop": "amazon",
+        "minEffPrice": 28410,
+        "minEffShop": "amazon",
+        "shopCount": 6
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 28990,
+        "minTaxShop": "amazon",
+        "minEffPrice": 28410,
+        "minEffShop": "amazon",
+        "shopCount": 6
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 28990,
+        "minTaxShop": "amazon",
+        "minEffPrice": 28410,
+        "minEffShop": "amazon",
+        "shopCount": 6
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 28990,
+        "minTaxShop": "amazon",
+        "minEffPrice": 28410,
+        "minEffShop": "amazon",
+        "shopCount": 6
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 28990,
+        "minTaxShop": "amazon",
+        "minEffPrice": 28410,
+        "minEffShop": "amazon",
+        "shopCount": 6
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 28990,
+        "minTaxShop": "amazon",
+        "minEffPrice": 28410,
+        "minEffShop": "amazon",
+        "shopCount": 6
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 28990,
+        "minTaxShop": "amazon",
+        "minEffPrice": 28410,
+        "minEffShop": "amazon",
+        "shopCount": 6
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 28990,
+        "minTaxShop": "amazon",
+        "minEffPrice": 28410,
+        "minEffShop": "amazon",
+        "shopCount": 6
+      },
+      {
+        "date": "2026-12-27",
+        "minTaxPrice": 29980,
+        "minTaxShop": "amazon",
+        "minEffPrice": 29680,
         "minEffShop": "amazon",
         "shopCount": 6
       },
@@ -1676,7 +2452,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 25280,
-        "minTaxShop": "amazon",
+        "minTaxShop": "tsukumo",
         "minEffPrice": 25019,
         "minEffShop": "amazon",
         "shopCount": 7
@@ -1779,9 +2555,97 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 35313,
+        "minTaxPrice": 34009,
         "minTaxShop": "amazon",
-        "minEffPrice": 34960,
+        "minEffPrice": 33669,
+        "minEffShop": "amazon",
+        "shopCount": 9
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 34350,
+        "minTaxShop": "amazon",
+        "minEffPrice": 34006,
+        "minEffShop": "amazon",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 34350,
+        "minTaxShop": "amazon",
+        "minEffPrice": 34006,
+        "minEffShop": "amazon",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 34350,
+        "minTaxShop": "amazon",
+        "minEffPrice": 34006,
+        "minEffShop": "amazon",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 36308,
+        "minTaxShop": "amazon",
+        "minEffPrice": 35945,
+        "minEffShop": "amazon",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 36308,
+        "minTaxShop": "amazon",
+        "minEffPrice": 35945,
+        "minEffShop": "amazon",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 35732,
+        "minTaxShop": "amazon",
+        "minEffPrice": 35375,
+        "minEffShop": "amazon",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 35732,
+        "minTaxShop": "amazon",
+        "minEffPrice": 35375,
+        "minEffShop": "amazon",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 36090,
+        "minTaxShop": "amazon",
+        "minEffPrice": 35729,
+        "minEffShop": "amazon",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 35732,
+        "minTaxShop": "amazon",
+        "minEffPrice": 35375,
+        "minEffShop": "amazon",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 35732,
+        "minTaxShop": "amazon",
+        "minEffPrice": 35375,
+        "minEffShop": "amazon",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-27",
+        "minTaxPrice": 36884,
+        "minTaxShop": "amazon",
+        "minEffPrice": 36515,
         "minEffShop": "amazon",
         "shopCount": 9
       },
@@ -1935,7 +2799,7 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 55086,
+        "minTaxPrice": 54743,
         "minTaxShop": "amazon",
         "minEffPrice": 50850,
         "minEffShop": "sofmap",
@@ -2066,8 +2930,16 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 24800,
-        "minTaxShop": "amazon",
+        "minTaxShop": "joshin",
         "minEffPrice": 24552,
+        "minEffShop": "joshin",
+        "shopCount": 5
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 24676,
+        "minTaxShop": "amazon",
+        "minEffPrice": 24429,
         "minEffShop": "amazon",
         "shopCount": 5
       },
@@ -2423,7 +3295,63 @@
         "date": "2026-12-16",
         "minTaxPrice": 38442,
         "minTaxShop": "amazon",
-        "minEffPrice": 37673,
+        "minEffPrice": 37214,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 39589,
+        "minTaxShop": "amazon",
+        "minEffPrice": 37214,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 39589,
+        "minTaxShop": "amazon",
+        "minEffPrice": 37214,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 39552,
+        "minTaxShop": "amazon",
+        "minEffPrice": 37179,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 39552,
+        "minTaxShop": "amazon",
+        "minEffPrice": 37179,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 36860,
+        "minTaxShop": "amazon",
+        "minEffPrice": 36491,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 36860,
+        "minTaxShop": "amazon",
+        "minEffPrice": 36491,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 36860,
+        "minTaxShop": "amazon",
+        "minEffPrice": 36491,
         "minEffShop": "amazon",
         "shopCount": 1
       }
@@ -2439,9 +3367,97 @@
       },
       {
         "date": "2026-12-16",
-        "minTaxPrice": 45548,
+        "minTaxPrice": 45520,
         "minTaxShop": "amazon",
-        "minEffPrice": 45093,
+        "minEffPrice": 45065,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 45520,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45065,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 45520,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45065,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 45520,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45065,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 45520,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45065,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 45520,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45065,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 45520,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45065,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 45520,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45065,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 45520,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45065,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 45520,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45065,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 45520,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45065,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-27",
+        "minTaxPrice": 45520,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45065,
         "minEffShop": "amazon",
         "shopCount": 1
       },
@@ -2544,7 +3560,95 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 16980,
-        "minTaxShop": "tsukumo",
+        "minTaxShop": "dospara",
+        "minEffPrice": 15282,
+        "minEffShop": "sofmap",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 17152,
+        "minTaxShop": "amazon",
+        "minEffPrice": 16812,
+        "minEffShop": "sofmap",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 17152,
+        "minTaxShop": "amazon",
+        "minEffPrice": 16812,
+        "minEffShop": "sofmap",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 18680,
+        "minTaxShop": "joshin",
+        "minEffPrice": 16812,
+        "minEffShop": "sofmap",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 18680,
+        "minTaxShop": "joshin",
+        "minEffPrice": 16812,
+        "minEffShop": "sofmap",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 18680,
+        "minTaxShop": "joshin",
+        "minEffPrice": 16812,
+        "minEffShop": "sofmap",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 18680,
+        "minTaxShop": "joshin",
+        "minEffPrice": 16812,
+        "minEffShop": "sofmap",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 18680,
+        "minTaxShop": "joshin",
+        "minEffPrice": 16812,
+        "minEffShop": "sofmap",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 18680,
+        "minTaxShop": "joshin",
+        "minEffPrice": 16812,
+        "minEffShop": "sofmap",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 18680,
+        "minTaxShop": "joshin",
+        "minEffPrice": 16812,
+        "minEffShop": "sofmap",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 16980,
+        "minTaxShop": "sofmap",
+        "minEffPrice": 15282,
+        "minEffShop": "sofmap",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-27",
+        "minTaxPrice": 16980,
+        "minTaxShop": "sofmap",
         "minEffPrice": 15282,
         "minEffShop": "sofmap",
         "shopCount": 8
@@ -2595,6 +3699,22 @@
       },
       {
         "date": "2026-12-16",
+        "minTaxPrice": 21480,
+        "minTaxShop": "amazon",
+        "minEffPrice": 21132,
+        "minEffShop": "biccamera",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 21480,
+        "minTaxShop": "amazon",
+        "minEffPrice": 21132,
+        "minEffShop": "biccamera",
+        "shopCount": 8
+      },
+      {
+        "date": "2026-12-18",
         "minTaxPrice": 22980,
         "minTaxShop": "amazon",
         "minEffPrice": 21132,
@@ -2796,7 +3916,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 15480,
-        "minTaxShop": "tsukumo",
+        "minTaxShop": "dospara",
         "minEffPrice": 15318,
         "minEffShop": "yodobashi",
         "shopCount": 5
@@ -2822,7 +3942,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 21270,
-        "minTaxShop": "tsukumo",
+        "minTaxShop": "dospara",
         "minEffPrice": 21057,
         "minEffShop": "tsukumo",
         "shopCount": 7
@@ -3030,7 +4150,7 @@
       {
         "date": "2026-12-16",
         "minTaxPrice": 10848,
-        "minTaxShop": "tsukumo",
+        "minTaxShop": "pckoubou",
         "minEffPrice": 10740,
         "minEffShop": "tsukumo",
         "shopCount": 4
@@ -3265,9 +4385,97 @@
     "core-i3-10105f": [
       {
         "date": "2026-12-16",
-        "minTaxPrice": 41560,
+        "minTaxPrice": 40418,
         "minTaxShop": "amazon",
-        "minEffPrice": 41144,
+        "minEffPrice": 38397,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 40418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 38397,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 40418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 38397,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 40418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 38397,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 40418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 38397,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 40418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 38397,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 40418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 38397,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 40418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 38397,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 40418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 38397,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 40418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 38397,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 40418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 38397,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-27",
+        "minTaxPrice": 40418,
+        "minTaxShop": "amazon",
+        "minEffPrice": 38397,
         "minEffShop": "amazon",
         "shopCount": 1
       },
@@ -3540,6 +4748,178 @@
         "minTaxPrice": 13280,
         "minTaxShop": "amazon",
         "minEffPrice": 13147,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      }
+    ],
+    "core-i9-12900f": [
+      {
+        "date": "2026-12-16",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-18",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-19",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-20",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-21",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-23",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-24",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-27",
+        "minTaxPrice": 91590,
+        "minTaxShop": "amazon",
+        "minEffPrice": 90674,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      }
+    ],
+    "ryzen-9-5900x": [
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 88484,
+        "minTaxShop": "amazon",
+        "minEffPrice": 87599,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      }
+    ],
+    "core-i9-10900kf": [
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 78148,
+        "minTaxShop": "amazon",
+        "minEffPrice": 77367,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      }
+    ],
+    "core-i7-9700": [
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 45739,
+        "minTaxShop": "amazon",
+        "minEffPrice": 45282,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      }
+    ],
+    "core-i5-6500": [
+      {
+        "date": "2026-12-17",
+        "minTaxPrice": 19188,
+        "minTaxShop": "amazon",
+        "minEffPrice": 18996,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-22",
+        "minTaxPrice": 17119,
+        "minTaxShop": "amazon",
+        "minEffPrice": 16948,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      }
+    ],
+    "core-i9-13900k": [
+      {
+        "date": "2026-12-25",
+        "minTaxPrice": 104538,
+        "minTaxShop": "amazon",
+        "minEffPrice": 103493,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-26",
+        "minTaxPrice": 104538,
+        "minTaxShop": "amazon",
+        "minEffPrice": 103493,
+        "minEffShop": "amazon",
+        "shopCount": 1
+      },
+      {
+        "date": "2026-12-27",
+        "minTaxPrice": 92918,
+        "minTaxShop": "amazon",
+        "minEffPrice": 91989,
         "minEffShop": "amazon",
         "shopCount": 1
       }

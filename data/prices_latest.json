@@ -139,8 +139,8 @@
       "count": 0,
       "ms": 6626
     },
-    "amazon": {
-      "label": "Amazon",
+    "sofmap": {
+      "label": "ソフマップ",
       "ok": true,
       "count": 477,
       "ms": 9514
@@ -259,7 +259,7 @@
           "title": "AMD Ryzen Threadripper 9980X BOX",
           "priceYen": 985500,
           "originalPriceYen": null,
-          "explicitPointYen": null,
+          "explicitPointYen": 9633,
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=341&PrdKey=K0001702502&Url=https%3a%2f%2fe-tokka.technob.co.jp%2f%3fPgID%3d245388&Hash=1aacae3655acdebde87898a0d931cb82",
@@ -789,6 +789,28 @@
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=3909&PrdKey=K0001782911&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%253D%252FVv6e0WKODg%2526subid%253D1%2526offerid%253D81293%252E1%2526type%253D10%2526tmpid%253D1863%2526RD%255FPARM1%253Dhttp%25253A%25252F%25252Fwww%252Epc%252Dkoubou%252Ejp%25252Fproducts%25252Fdetail%252Ephp%253Fproduct%255Fid%253D1222461&Hash=1e08afdc78a1b4e6e9dc0b20ce1280f0",
           "source": "kakaku"
         },
+        "tsukumo": {
+          "shopId": "tsukumo",
+          "title": "AMD Ryzen 9 9950X3D2 Dual Edition BOX",
+          "priceYen": 173800,
+          "originalPriceYen": null,
+          "explicitPointYen": null,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001782911&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0730143318327%252F%253Fcid%253Dkakakukcom&Hash=2ea193bf0b54b63d4b58c7a05a4184c9",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 9 9950X3D2 Dual Edition BOX",
+          "priceYen": 193110,
+          "originalPriceYen": null,
+          "explicitPointYen": 19311,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001782911&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001009838195%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dAMD%2bRyzen%2b9%2b9950X3D2%2bwithout%2bCooler%2b%25E3%2583%2587%25E3%2583%25A5%25E3%2582%25A2%25E3%2583%25AB%25E3%2582%25A8%25E3%2583%2587%25E3%2582%25A3%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2b%25E3%2583%2587%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%2588%25E3%2583%2583%25E3%2583%2597%2b%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B5%2b100-100001978WOF&Hash=d9ef76699bfdc6b39f415574e32b61fb",
+          "source": "kakaku"
+        },
         "pcones": {
           "shopId": "pcones",
           "title": "AMD Ryzen 9 9950X3D2 Dual Edition BOX",
@@ -911,11 +933,11 @@
           "title": "Ryzen 9 9950X3D　100-100000719WOF　【国内正規品】",
           "priceYen": 115800,
           "originalPriceYen": null,
-          "explicitPointYen": null,
+          "explicitPointYen": 1159,
           "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://shop.tsukumo.co.jp/goods/0730143315555/",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001670215&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0DVZSG8D5%252fref%253dasc_df_B0DVZSG8D51798275600000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0DVZSG8D5_K0001670215_536%2526me%253dAN1VRQENFRJN5&Hash=948e471bb051782cd7b904cf20f9ef35",
+          "source": "kakaku"
         },
         "yodobashi": {
           "shopId": "yodobashi",
@@ -959,6 +981,28 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=3909&PrdKey=K0001670215&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%253D%252FVv6e0WKODg%2526subid%253D1%2526offerid%253D81293%252E1%2526type%253D10%2526tmpid%253D1863%2526RD%255FPARM1%253Dhttp%25253A%25252F%25252Fwww%252Epc%252Dkoubou%252Ejp%25252Fproducts%25252Fdetail%252Ephp%253Fproduct%255Fid%253D1145159&Hash=80e7f39f368773a8d1c49acc54fe5b51",
+          "source": "kakaku"
+        },
+        "tsukumo": {
+          "shopId": "tsukumo",
+          "title": "AMD Ryzen 9 9950X3D BOX",
+          "priceYen": 115800,
+          "originalPriceYen": null,
+          "explicitPointYen": null,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001670215&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0730143315555%252F%253Fcid%253Dkakakukcom&Hash=b8e4e166a10b14cc8d42f7fb2cbaf474",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 9 9950X3D BOX",
+          "priceYen": 127490,
+          "originalPriceYen": null,
+          "explicitPointYen": 12749,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001670215&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008988536%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dAMD%2bRyzen%2b9%2b9950X3D%2b%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B5%2b100-100000719WOF&Hash=9dcff262ceaac60393e10970abb32aca",
           "source": "kakaku"
         },
         "applied": {
@@ -1094,7 +1138,7 @@
           "title": "Core Ultra 7 270K Plus　BX80768270K",
           "priceYen": 53780,
           "originalPriceYen": null,
-          "explicitPointYen": null,
+          "explicitPointYen": 541,
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://shop.tsukumo.co.jp/goods/0735858553308/",
@@ -1155,6 +1199,17 @@
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=3909&PrdKey=K0001779822&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%253D%252FVv6e0WKODg%2526subid%253D1%2526offerid%253D81293%252E1%2526type%253D10%2526tmpid%253D1863%2526RD%255FPARM1%253Dhttp%25253A%25252F%25252Fwww%252Epc%252Dkoubou%252Ejp%25252Fproducts%25252Fdetail%252Ephp%253Fproduct%255Fid%253D1217284&Hash=c848e4363891ea71de1298f4e9681d53",
           "source": "kakaku"
         },
+        "tsukumo": {
+          "shopId": "tsukumo",
+          "title": "インテル Core Ultra 7 270K Plus BOX",
+          "priceYen": 53780,
+          "originalPriceYen": null,
+          "explicitPointYen": null,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001779822&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0735858553308%252F%253Fcid%253Dkakakukcom&Hash=492506d9747ad2b291255f0c1e887e54",
+          "source": "kakaku"
+        },
         "applied": {
           "shopId": "applied",
           "title": "インテル Core Ultra 7 270K Plus BOX",
@@ -1175,6 +1230,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1877&PrdKey=K0001779822&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d3343316%26pid%3d884622237%26vc_url%3dhttps%253A%252F%252Fjoshinweb%252ejp%252Fperipheral%252F22814%252F0735858553308%252ehtml%253FACK%253DADKC%2526utm_source%253Dkakaku%2526utm_medium%253Daffiliate&Hash=135bdd54209453dddde99107c78dd77f",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "インテル Core Ultra 7 270K Plus BOX",
+          "priceYen": 59760,
+          "originalPriceYen": null,
+          "explicitPointYen": 5976,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001779822&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001009802054%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dIntel%2bCore%2bUltra%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25BA%2bCore%2bUltra%2b7%2b270K%2bPlus%2bLGA1851%25E3%2582%25BD%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E5%25AF%25BE%25E5%25BF%259C%2bBX80768270K&Hash=3faea9a8785f8597a4f9992c416be57f",
           "source": "kakaku"
         },
         "biccamera": {
@@ -1305,16 +1371,16 @@
     },
     "core-ultra-9-285k": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "Intel インテル Intel Core Ultraシリーズ Core Ultra 9-285K LGA1851ソケット対応 BX80768285K",
-          "priceYen": 122820,
+        "amazon": {
+          "shopId": "amazon",
+          "title": "インテル Core Ultra 9 285K BOX",
+          "priceYen": 86793,
           "originalPriceYen": null,
-          "explicitPointYen": null,
+          "explicitPointYen": 868,
           "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008765882/",
-          "source": "direct"
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001658283&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0DFKC99VL%252fref%253dasc_df_B0DFKC99VL1798315200000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0DFKC99VL_K0001658283_d0b%2526me%253dA2A4F0AM23Q2FN&Hash=5e63fb55c668ea5deacd646a77f443b2",
+          "source": "kakaku"
         },
         "amazon": {
           "shopId": "amazon",
@@ -1933,17 +1999,6 @@
     },
     "core-i9-14900k": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "Intel インテル 第14世代 Core i9-14900K BX8071514900K",
-          "priceYen": 108520,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008121689/",
-          "source": "direct"
-        },
         "amazon": {
           "shopId": "amazon",
           "title": "intel 第14世代 CPU Core i9-14900K (アンロック版・GPU機能付き) 24コア/32スレッド 最大周波数 6.0GHz LGA1700 日本国内正規品 BX8071514900K",
@@ -2044,17 +2099,6 @@
     },
     "core-i9-14900kf": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "Intel インテル 第14世代 Core i9-14900KF BX8071514900KF",
-          "priceYen": 98780,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008121688/",
-          "source": "direct"
-        },
         "amazon": {
           "shopId": "amazon",
           "title": "intel 第14世代 CPU Core i9-14900KF (アンロック版・GPU機能なし) 24コア/32スレッド 最大周波数 6.0GHz LGA1700 日本国内正規品 BX8071514900KF",
@@ -2125,7 +2169,7 @@
         },
         "amazon": {
           "shopId": "amazon",
-          "title": "Intel Core Ultra 7 265KF",
+          "title": "インテル Core Ultra 7 265KF BOX",
           "priceYen": 46480,
           "originalPriceYen": null,
           "explicitPointYen": null,
@@ -2143,6 +2187,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1877&PrdKey=K0001658285&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d3343316%26pid%3d884622237%26vc_url%3dhttps%253A%252F%252Fjoshinweb%252ejp%252Fperipheral%252F22814%252F0735858550444%252ehtml%253FACK%253DADKC%2526utm_source%253Dkakaku%2526utm_medium%253Daffiliate&Hash=25d42d2cda41ccebe2de9a0c744baa11",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "インテル Core Ultra 7 265KF BOX",
+          "priceYen": 53080,
+          "originalPriceYen": null,
+          "explicitPointYen": 5308,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001658285&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008765884%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dIntel%2bCore%2bUltra%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25BA%2bCore%2bUltra%2b7-265KF%2bLGA1851%25E3%2582%25BD%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E5%25AF%25BE%25E5%25BF%259C%2bBX80768265KF&Hash=bbd9789c148a427b196521be4e95df08",
           "source": "kakaku"
         },
         "biccamera": {
@@ -2280,8 +2335,8 @@
           "explicitPointYen": null,
           "isSale": true,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0DFK2MH2D",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001658284&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0DFK2MH2D%252fref%253dasc_df_B0DFK2MH2D1798336800000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0DFK2MH2D_K0001658284_a42%2526me%253dA37RHH4EUQHMOH&Hash=e98c6f4e69db2fcee3aeee6890515699",
+          "source": "kakaku"
         },
         "joshin": {
           "shopId": "joshin",
@@ -2453,27 +2508,16 @@
     },
     "ryzen-9-9900x3d": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "日本AMD AMD AMD Ryzen 9 9900X3D プロセッサ 100-100001368WOF",
-          "priceYen": 113860,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008988537/",
-          "source": "direct"
-        },
         "amazon": {
           "shopId": "amazon",
-          "title": "AMD CPU Ryzen 9 9900X3D W/O Cooler 100-100001368WOF CP1651",
+          "title": "AMD Ryzen 9 9900X3D BOX",
           "priceYen": 89889,
-          "originalPriceYen": 116971,
+          "originalPriceYen": null,
           "explicitPointYen": 899,
-          "isSale": true,
+          "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0DWGWN8GY",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001670216&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0DWGWN8GY%252fref%253dasc_df_B0DWGWN8GY1798315200000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0DWGWN8GY_K0001670216_240%2526me%253dAXCLB9PB3S52U&Hash=951b22fff4ede343a60fc6cd65654766",
+          "source": "kakaku"
         },
         "joshin": {
           "shopId": "joshin",
@@ -2528,6 +2572,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001670216&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0409172914014%252F%253Fcid%253Dkakakukcom&Hash=ba946b374430ac41099d7246d1f7374f",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 9 9900X3D BOX",
+          "priceYen": 113860,
+          "originalPriceYen": null,
+          "explicitPointYen": 11386,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001670216&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008988537%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dAMD%2bRyzen%2b9%2b9900X3D%2b%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B5%2b100-100001368WOF&Hash=9ce45a0e920fc62e5e7113734fea4ec9",
           "source": "kakaku"
         },
         "applied": {
@@ -2667,7 +2722,7 @@
           "title": "AMD Ryzen 9 9900X BOX",
           "priceYen": 69646,
           "originalPriceYen": null,
-          "explicitPointYen": null,
+          "explicitPointYen": 655,
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001630331&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0730143315296%252F%253Fcid%253Dkakakukcom&Hash=1cec190659715193b175efd1e7a9527a",
@@ -2997,14 +3052,25 @@
         },
         "amazon": {
           "shopId": "amazon",
-          "title": "【Amazon.co.jp限定】 インテル（intel） CPU Core Ultra 5 250K Plus 国内正規代理店保証1年付",
+          "title": "インテル Core Ultra 5 250K Plus BOX",
           "priceYen": 41910,
           "originalPriceYen": null,
           "explicitPointYen": 419,
           "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0GMKXVVJQ",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001782751&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0GMKXVVJQ%252fref%253dasc_df_B0GMKXVVJQ1798315200000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0GMKXVVJQ_K0001782751_ac0%2526me%253dAN1VRQENFRJN5&Hash=57493cd10f9b1750363806ad6804b8a4",
+          "source": "kakaku"
+        },
+        "sofmap": {
+          "shopId": "sofmap",
+          "title": "インテル Core Ultra 5 250K Plus BOX",
+          "priceYen": 35624,
+          "originalPriceYen": null,
+          "explicitPointYen": null,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1824&PrdKey=K0001782751&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%3d%2fVv6e0WKODg%26subid%3d%26offerid%3d260508.1%26type%3d10%26tmpid%3d10378%26RD_PARM1%3dhttps%25253a%25252f%25252fwww%25252esofmap%25252ecom%25252fproduct_detail%25252fexec%25252f%25253fsku%25253d102023780%252526gid%25253d%252526utm_source%25253daff%252526utm_medium%25253dkkc&Hash=641d3bfa5addd339c827b4842e9b530d",
+          "source": "kakaku"
         },
         "sofmap": {
           "shopId": "sofmap",
@@ -3189,17 +3255,6 @@
     },
     "core-i7-14700k": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "Intel インテル 第14世代 Core i7-14700K BX8071514700K",
-          "priceYen": 71780,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008121691/",
-          "source": "direct"
-        },
         "amazon": {
           "shopId": "amazon",
           "title": "intel 第14世代 CPU Core i7-14700K (アンロック版・GPU機能付き) 20コア/28スレッド 最大周波数 5.6GHz LGA1700 日本国内正規品 BX8071514700K",
@@ -3508,17 +3563,6 @@
     },
     "ryzen-9-7900x": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "日本AMD AMD Zen 4 アーキテクチャー採用 AMD Ryzen 9 7900X 100-100000589WOF",
-          "priceYen": 68660,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001007407643/",
-          "source": "direct"
-        },
         "pcones": {
           "shopId": "pcones",
           "title": "AMD Ryzen 9 7900X BOX",
@@ -3550,6 +3594,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1747&PrdKey=K0001467704&Url=http%3a%2f%2fwww.edion.com%2fdetail.html%3fp_cd%3d00072152768%26utm_source%3dwebkoukoku%26utm_medium%3dkakakucom%26utm_campaign%3dkakaku01&Hash=44eb01fa7531c16e6b0cf896f696bd1a",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 9 7900X BOX",
+          "priceYen": 68660,
+          "originalPriceYen": null,
+          "explicitPointYen": 6866,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001467704&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001007407643%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dZen%2b4%2b%25E3%2582%25A2%25E3%2583%25BC%25E3%2582%25AD%25E3%2583%2586%25E3%2582%25AF%25E3%2583%2581%25E3%2583%25A3%25E3%2583%25BC%25E6%258E%25A1%25E7%2594%25A8%2bAMD%2bRyzen%2b9%2b7900X%2b100-100000589WOF&Hash=e6b13d81b87fd5b2014d34ab0d4e8a87",
           "source": "kakaku"
         },
         "sofmap": {
@@ -4020,12 +4075,12 @@
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1925&PrdKey=K0001677984&Url=https%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%3d%2fVv6e0WKODg%26subid%3d0%26offerid%3d139701.1%26type%3d10%26tmpid%3d2284%26RD_PARM1%3dhttps%25253A%25252F%25252Fwww.kojima.net%25252Fec%25252Fprod_detail.html%25253Fprod%25253D0735858550987%252526sku%25253D0735858550987%252526utm_source%25253Daffiliate%252526utm_medium%25253Dcpa%252526utm_campaign%25253Daff_01_kakaku%252526argument%25253DHk5pL55q%252526dmai%25253Daf_01_kakaku&Hash=89662dc0de8774c288242a099dbc753b",
           "source": "kakaku"
         },
-        "amazon": {
-          "shopId": "amazon",
-          "title": "【Amazon.co.jp限定】 インテル（intel） CPU Core Ultra 7 265 国内正規代理店保証1年付",
-          "priceYen": 73270,
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "インテル Core Ultra 7 265 BOX",
+          "priceYen": 70370,
           "originalPriceYen": null,
-          "explicitPointYen": 733,
+          "explicitPointYen": 7037,
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://www.amazon.co.jp/dp/B0DXDWLD3T",
@@ -4170,17 +4225,6 @@
     },
     "core-i9-14900f": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "Intel インテル 第14世代 Core i9-14900F BX8071514900F",
-          "priceYen": 114600,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008228615/",
-          "source": "direct"
-        },
         "amazon": {
           "shopId": "amazon",
           "title": "インテル Core i9 14900F BOX",
@@ -4279,8 +4323,8 @@
           "explicitPointYen": null,
           "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0CQ24VW72",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001596163&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0CQ24VW72%252fref%253dasc_df_B0CQ24VW721797462000000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0CQ24VW72_K0001596163_cef%2526me%253dA21WVH3UZJ42K9&Hash=d85c52878e9d26e787ddc910b4c30a47",
+          "source": "kakaku"
         },
         "joshin": {
           "shopId": "joshin",
@@ -4369,7 +4413,7 @@
       "offers": {
         "amazon": {
           "shopId": "amazon",
-          "title": "AMD Ryzen 9 5950X without cooler 3.4GHz 16コア / 32スレッド 72MB 105W 100-100000059WOF",
+          "title": "AMD Ryzen 9 5950X BOX",
           "priceYen": 65657,
           "originalPriceYen": null,
           "explicitPointYen": 657,
@@ -4426,11 +4470,11 @@
       "offers": {
         "amazon": {
           "shopId": "amazon",
-          "title": "intel インテル CPU 第13世代 Core i7-13700K BOX BX8071513700K / 国内正規流通品",
+          "title": "インテル Core i7 13700K BOX",
           "priceYen": 74500,
           "originalPriceYen": null,
           "explicitPointYen": null,
-          "isSale": true,
+          "isSale": false,
           "stockText": "在庫あり",
           "url": "https://www.amazon.co.jp/dp/B0BCF57FL5",
           "source": "direct"
@@ -4503,28 +4547,6 @@
     },
     "core-ultra-5-245k": {
       "offers": {
-        "tsukumo": {
-          "shopId": "tsukumo",
-          "title": "Core Ultra 5 245K　BX80768245K",
-          "priceYen": 36800,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫あり",
-          "url": "https://shop.tsukumo.co.jp/goods/0735858550543/",
-          "source": "direct"
-        },
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "Intel インテル Intel Core Ultraシリーズ Core Ultra 5-245K LGA1851ソケット対応 BX80768245K",
-          "priceYen": 38660,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008765885/",
-          "source": "direct"
-        },
         "pcones": {
           "shopId": "pcones",
           "title": "インテル Core Ultra 5 245K BOX",
@@ -4544,8 +4566,8 @@
           "explicitPointYen": null,
           "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0DFK2P311",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001658286&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0DFK2P311%252fref%253dasc_df_B0DFK2P3111798336800000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0DFK2P311_K0001658286_704%2526me%253dA1DKY56DYY0PN7&Hash=afdc708da69f99ba43ade51e829b524e",
+          "source": "kakaku"
         },
         "sofmap": {
           "shopId": "sofmap",
@@ -4556,6 +4578,28 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1824&PrdKey=K0001658286&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%3d%2fVv6e0WKODg%26subid%3d%26offerid%3d260508.1%26type%3d10%26tmpid%3d10378%26RD_PARM1%3dhttps%25253a%25252f%25252fwww%25252esofmap%25252ecom%25252fproduct_detail%25252fexec%25252f%25253fsku%25253d101246307%252526gid%25253d%252526utm_source%25253daff%252526utm_medium%25253dkkc&Hash=c2b34a239a5de8e1da41dbe40b297d8b",
+          "source": "kakaku"
+        },
+        "tsukumo": {
+          "shopId": "tsukumo",
+          "title": "インテル Core Ultra 5 245K BOX",
+          "priceYen": 36800,
+          "originalPriceYen": null,
+          "explicitPointYen": null,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001658286&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0735858550543%252F%253Fcid%253Dkakakukcom&Hash=ba38803737f2f89f68f2a86bfa97345d",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "インテル Core Ultra 5 245K BOX",
+          "priceYen": 38660,
+          "originalPriceYen": null,
+          "explicitPointYen": 3866,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001658286&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008765885%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dIntel%2bCore%2bUltra%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25BA%2bCore%2bUltra%2b5-245K%2bLGA1851%25E3%2582%25BD%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E5%25AF%25BE%25E5%25BF%259C%2bBX80768245K&Hash=2ba2813924f5f508d952c7410706d966",
           "source": "kakaku"
         },
         "biccamera": {
@@ -4669,8 +4713,8 @@
           "explicitPointYen": 313,
           "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0DFK8HHK4",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001658287&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0DFK8HHK4%252fref%253dasc_df_B0DFK8HHK41798326000000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0DFK8HHK4_K0001658287_c8b%2526me%253dAXCLB9PB3S52U&Hash=0f69c015d43cab75f6eb9fade6ff7187",
+          "source": "kakaku"
         },
         "sofmap": {
           "shopId": "sofmap",
@@ -4681,6 +4725,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1824&PrdKey=K0001658287&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%3d%2fVv6e0WKODg%26subid%3d%26offerid%3d260508.1%26type%3d10%26tmpid%3d10378%26RD_PARM1%3dhttps%25253a%25252f%25252fwww%25252esofmap%25252ecom%25252fproduct_detail%25252fexec%25252f%25253fsku%25253d101246308%252526gid%25253d%252526utm_source%25253daff%252526utm_medium%25253dkkc&Hash=92caef19abde54874bc223e85b8d1d74",
+          "source": "kakaku"
+        },
+        "tsukumo": {
+          "shopId": "tsukumo",
+          "title": "インテル Core Ultra 5 245KF BOX",
+          "priceYen": 30970,
+          "originalPriceYen": null,
+          "explicitPointYen": null,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001658287&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0735858550567%252F%253Fcid%253Dkakakukcom&Hash=367ff1fe0263b04920fc175667eafd9b",
           "source": "kakaku"
         },
         "biccamera": {
@@ -4795,8 +4850,8 @@
           "explicitPointYen": 573,
           "isSale": true,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0D6NMCZG1",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001630334&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0D6NMCZG1%252fref%253dasc_df_B0D6NMCZG11798336800000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0D6NMCZG1_K0001630334_cf5%2526me%253dAXCLB9PB3S52U&Hash=8cea0481b9604b28393a3bd778ca3c8e",
+          "source": "kakaku"
         },
         "joshin": {
           "shopId": "joshin",
@@ -4840,6 +4895,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1824&PrdKey=K0001630334&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%3d%2fVv6e0WKODg%26subid%3d%26offerid%3d260508.1%26type%3d10%26tmpid%3d10378%26RD_PARM1%3dhttps%25253a%25252f%25252fwww%25252esofmap%25252ecom%25252fproduct_detail%25252fexec%25252f%25253fsku%25253d101059745%252526gid%25253d%252526utm_source%25253daff%252526utm_medium%25253dkkc&Hash=f30ed26dc374d06e76e7d147488c363c",
+          "source": "kakaku"
+        },
+        "tsukumo": {
+          "shopId": "tsukumo",
+          "title": "AMD Ryzen 9 5900XT BOX",
+          "priceYen": 60496,
+          "originalPriceYen": null,
+          "explicitPointYen": null,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001630334&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0730143316552%252F%253Fcid%253Dkakakukcom&Hash=7ff0854adaa18faaa51352f95d202d27",
           "source": "kakaku"
         },
         "applied": {
@@ -4939,14 +5005,25 @@
         },
         "amazon": {
           "shopId": "amazon",
-          "title": "Intel Core i7-14700F デスクトッププロセッサー 20コア (8 Pコア + 12 Eコア) 最大5.4GHz",
+          "title": "インテル Core i7 14700F BOX",
           "priceYen": 56853,
           "originalPriceYen": null,
           "explicitPointYen": 580,
           "isSale": true,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0CQ1P2TRN",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001596166&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0CQ1P2TRN%252fref%253dasc_df_B0CQ1P2TRN1798282800000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0CQ1P2TRN_K0001596166_fca%2526me%253dAXCLB9PB3S52U&Hash=f2d71d6456acfefefed203d6561e0075",
+          "source": "kakaku"
+        },
+        "dospara": {
+          "shopId": "dospara",
+          "title": "インテル Core i7 14700F BOX",
+          "priceYen": 56980,
+          "originalPriceYen": null,
+          "explicitPointYen": 285,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1547&PrdKey=K0001596166&Url=https%3a%2f%2fwww.dospara.co.jp%2fSBR1328%2fIC497965.html%3futm_source%3dkakaku.com%26utm_medium%3dreferral%26utm_campaign%3dkakaku_parts_camp%26_bdadid%3dJPGTE5.00002isv&Hash=23d27495a5cdf728e581c7e8d283d844",
+          "source": "kakaku"
         },
         "dospara": {
           "shopId": "dospara",
@@ -4979,6 +5056,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1877&PrdKey=K0001596166&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d3343316%26pid%3d884622237%26vc_url%3dhttps%253A%252F%252Fjoshinweb%252ejp%252Fperipheral%252F22814%252F0735858547680%252ehtml%253FACK%253DADKC%2526utm_source%253Dkakaku%2526utm_medium%253Daffiliate&Hash=6c5d11c4a4d4f0e939be56448825f2e5",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "インテル Core i7 14700F BOX",
+          "priceYen": 63170,
+          "originalPriceYen": null,
+          "explicitPointYen": 6317,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001596166&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008228613%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3d%25E7%25AC%25AC14%25E4%25B8%2596%25E4%25BB%25A3%2bCore%2bi7-14700F%2bBX8071514700F&Hash=15f653ca8e69d5410a4f48683ed93863",
           "source": "kakaku"
         },
         "pcones": {
@@ -5066,11 +5154,11 @@
           "title": "Intel Core i7-14700 デスクトッププロセッサー 20コア (8 Pコア + 12 Eコア) 最大5.4GHz",
           "priceYen": 59800,
           "originalPriceYen": null,
-          "explicitPointYen": null,
+          "explicitPointYen": 299,
           "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0CQ1QJZM2",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1547&PrdKey=K0001596165&Url=https%3a%2f%2fwww.dospara.co.jp%2fSBR1328%2fIC497964.html%3futm_source%3dkakaku.com%26utm_medium%3dreferral%26utm_campaign%3dkakaku_parts_camp%26_bdadid%3dJPGTE5.00002isv&Hash=a5f846c3cdea26dfaf464f3f4132a132",
+          "source": "kakaku"
         },
         "dospara": {
           "shopId": "dospara",
@@ -5103,6 +5191,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1877&PrdKey=K0001596165&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d3343316%26pid%3d884622237%26vc_url%3dhttps%253A%252F%252Fjoshinweb%252ejp%252Fperipheral%252F22814%252F0735858547673%252ehtml%253FACK%253DADKC%2526utm_source%253Dkakaku%2526utm_medium%253Daffiliate&Hash=3bdbb4ac948ec6ee9561f7b555de35c9",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "インテル Core i7 14700 BOX",
+          "priceYen": 66450,
+          "originalPriceYen": null,
+          "explicitPointYen": 6645,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001596165&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008228612%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3d%25E7%25AC%25AC14%25E4%25B8%2596%25E4%25BB%25A3%2bCore%2bi7-14700%2bBX8071514700&Hash=9b090d4ac4ac51767a8d0e6f10be576f",
           "source": "kakaku"
         },
         "pcones": {
@@ -5214,7 +5313,7 @@
         }
       },
       "kakakuLowest": {
-        "lowestPrice": 59310,
+        "lowestPrice": 59309,
         "lowestShop": "ECJOY!",
         "itemUrl": "https://kakaku.com/item/K0001596165/",
         "title": "インテル Core i7 14700 BOX"
@@ -5312,6 +5411,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001766727&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0730143318280%252F%253Fcid%253Dkakakukcom&Hash=253f8a09d658bfc4893a90ccc117208e",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 7 9850X3D BOX",
+          "priceYen": 85420,
+          "originalPriceYen": null,
+          "explicitPointYen": 8542,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001766727&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001009643220%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dRyzen%2b7%2b9000%2b%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25BA%2b%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B5%2bAMD%2bRyzen%2b7%2b9850X3D%2bwithout%2bCooler%2b100-100001973WOF&Hash=d19c397f68a25049611771ffce1fca24",
           "source": "kakaku"
         },
         "pcones": {
@@ -5561,28 +5671,6 @@
     },
     "core-ultra-5-235": {
       "offers": {
-        "tsukumo": {
-          "shopId": "tsukumo",
-          "title": "Core Ultra 5 235　BX80768235",
-          "priceYen": 46880,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫わずか",
-          "url": "https://shop.tsukumo.co.jp/goods/0735858551397/",
-          "source": "direct"
-        },
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "Intel インテル Intel Core Ultraシリーズ Core Ultra 5 235 LGA1851ソケット対応 BX80768235",
-          "priceYen": 52540,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008893117/",
-          "source": "direct"
-        },
         "sofmap": {
           "shopId": "sofmap",
           "title": "インテル Core Ultra 5 235 BOX",
@@ -5726,7 +5814,7 @@
       },
       "kakakuLowest": {
         "lowestPrice": 46880,
-        "lowestShop": "ソフマップ.com",
+        "lowestShop": "パソコン工房",
         "itemUrl": "https://kakaku.com/item/K0001673194/",
         "title": "インテル Core Ultra 5 235 BOX"
       }
@@ -5808,6 +5896,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001661801&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0730143315289%252F%253Fcid%253Dkakakukcom&Hash=04a0d3e1886434f7b6b40cf3bdd4297e",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 7 9800X3D BOX",
+          "priceYen": 75090,
+          "originalPriceYen": null,
+          "explicitPointYen": 7509,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001661801&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008808687%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dAMD%2bRyzen%2b7%2b9800X3D%2b%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B5%2b100-00001084WOF&Hash=266d5ebb358b4485dc1a99d6e7e4289a",
           "source": "kakaku"
         },
         "pcones": {
@@ -6062,17 +6161,6 @@
     },
     "core-i5-14600k": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "Intel インテル 第14世代 Core i5-14600K BX8071514600K",
-          "priceYen": 49730,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008121693/",
-          "source": "direct"
-        },
         "amazon": {
           "shopId": "amazon",
           "title": "インテル Core i5 14600K BOX",
@@ -6319,6 +6407,17 @@
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1925&PrdKey=K0001630332&Url=https%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%3d%2fVv6e0WKODg%26subid%3d0%26offerid%3d139701.1%26type%3d10%26tmpid%3d2284%26RD_PARM1%3dhttps%25253A%25252F%25252Fwww.kojima.net%25252Fec%25252Fprod_detail.html%25253Fprod%25253D0730143315593%252526sku%25253D0730143315593%252526utm_source%25253Daffiliate%252526utm_medium%25253Dcpa%252526utm_campaign%25253Daff_01_kakaku%252526argument%25253DHk5pL55q%252526dmai%25253Daf_01_kakaku&Hash=a0dda5091f85c2339be2753248bc9bc2",
           "source": "kakaku"
         },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 7 9700X BOX",
+          "priceYen": 55330,
+          "originalPriceYen": null,
+          "explicitPointYen": 5533,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001630332&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008661707%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dRyzen%2b7%2b9000%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25BA%2bAMD%2bRyzen%2b7%2b9700X%2b100-100001404WOF&Hash=266f87f66b578b56db4a70e6b50cce4e",
+          "source": "kakaku"
+        },
         "pcones": {
           "shopId": "pcones",
           "title": "AMD Ryzen 7 9700X BOX",
@@ -6482,27 +6581,27 @@
     },
     "ryzen-7-7700x": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "日本AMD AMD Zen 4 アーキテクチャー採用 AMD Ryzen 7 7700X 100-100000591WOF",
-          "priceYen": 80270,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001007407644/",
-          "source": "direct"
-        },
         "amazon": {
           "shopId": "amazon",
-          "title": "AMD Ryzen 7 7700X Box coolerなし 8コア16スレッド / 4.5GHz(Boost 5.4GHz) 105W 100-100000591WOF 三年保証 [並行輸入品]",
-          "priceYen": 43500,
+          "title": "AMD Ryzen 7 7700X BOX",
+          "priceYen": 43781,
           "originalPriceYen": null,
           "explicitPointYen": null,
           "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0BGX738W4",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001467705&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0BBHHT8LY%252fref%253dasc_df_B0BBHHT8LY1798336800000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0BBHHT8LY_K0001467705_5fb%2526me%253dA573OUKXZ3573&Hash=932e30ed4d8a49f511b5146b8d79f90f",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 7 7700X BOX",
+          "priceYen": 80270,
+          "originalPriceYen": null,
+          "explicitPointYen": 8027,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001467705&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001007407644%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dZen%2b4%2b%25E3%2582%25A2%25E3%2583%25BC%25E3%2582%25AD%25E3%2583%2586%25E3%2582%25AF%25E3%2583%2581%25E3%2583%25A3%25E3%2583%25BC%25E6%258E%25A1%25E7%2594%25A8%2bAMD%2bRyzen%2b7%2b7700X%2b100-100000591WOF&Hash=96b732af0e1819c9f03c0270bcdbb71d",
+          "source": "kakaku"
         },
         "pcones": {
           "shopId": "pcones",
@@ -6809,17 +6908,6 @@
     },
     "ryzen-7-7800x3d": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "日本AMD AMD ゲーミング・プロセッサー AMD Ryzen 7 7800X3D 100-100000910WOF",
-          "priceYen": 72550,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001007766420/",
-          "source": "direct"
-        },
         "dospara": {
           "shopId": "dospara",
           "title": "AMD Ryzen 7 7800X3D BOX",
@@ -7094,8 +7182,8 @@
           "explicitPointYen": null,
           "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0H71CW1SZ",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001794004&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0H71CW1SZ%252fref%253dasc_df_B0H71CW1SZ1798326000000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0H71CW1SZ_K0001794004_4b5%2526me%253dA1E8VTHATMNMEH&Hash=8b4a306f86e87ac0dddd4304a682a4ce",
+          "source": "kakaku"
         },
         "joshin": {
           "shopId": "joshin",
@@ -7358,6 +7446,17 @@
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1925&PrdKey=K0001673195&Url=https%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%3d%2fVv6e0WKODg%26subid%3d0%26offerid%3d139701.1%26type%3d10%26tmpid%3d2284%26RD_PARM1%3dhttps%25253A%25252F%25252Fwww.kojima.net%25252Fec%25252Fprod_detail.html%25253Fprod%25253D0735858550826%252526sku%25253D0735858550826%252526utm_source%25253Daffiliate%252526utm_medium%25253Dcpa%252526utm_campaign%25253Daff_01_kakaku%252526argument%25253DHk5pL55q%252526dmai%25253Daf_01_kakaku&Hash=0783dd19dfde04a17e4545a39b11ba74",
           "source": "kakaku"
         },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "インテル Core Ultra 5 225 BOX",
+          "priceYen": 34320,
+          "originalPriceYen": null,
+          "explicitPointYen": 3432,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001673195&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008893118%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dIntel%2bCore%2bUltra%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25BA%2bCore%2bUltra%2b5%2b225%2bLGA1851%25E3%2582%25BD%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E5%25AF%25BE%25E5%25BF%259C%2bBX80768225&Hash=3efe7f4595f0f15dad5efc76ddb78cdc",
+          "source": "kakaku"
+        },
         "joshin": {
           "shopId": "joshin",
           "title": "インテル Core Ultra 5 225 BOX",
@@ -7490,17 +7589,6 @@
     },
     "ryzen-7-8700f": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "日本AMD AMD Ryzen7 8000シリーズ AMD Ryzen 7 8700F 100-100001590BOX",
-          "priceYen": 48910,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008510372/",
-          "source": "direct"
-        },
         "amazon": {
           "shopId": "amazon",
           "title": "AMD Ryzen 7 8700F, with Wraith Stealth Cooler AM5 4.1GHz 8コア / 16スレッド 24MB 65W 100-100001590BOX",
@@ -7532,6 +7620,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001627722&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0730143316699%252F%253Fcid%253Dkakakukcom&Hash=00f4e5f2cb10351a0a516e5e491ced05",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 7 8700F BOX",
+          "priceYen": 48910,
+          "originalPriceYen": null,
+          "explicitPointYen": 4891,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001627722&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008510372%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dRyzen7%2b8000%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25BA%2bAMD%2bRyzen%2b7%2b8700F%2b100-100001590BOX&Hash=918f4278c467871647a2477f143ea927",
           "source": "kakaku"
         },
         "biccamera": {
@@ -7620,10 +7719,10 @@
           "priceYen": 45000,
           "originalPriceYen": 54223,
           "explicitPointYen": null,
-          "isSale": true,
+          "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0FK5SQZ44",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001708081&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0FK5SQZ44%252fref%253dasc_df_B0FK5SQZ441798326000000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0FK5SQZ44_K0001708081_4b4%2526me%253dAGBP42DDV2UPX&Hash=a1bec92fb76e9e4c0fbce38510abc9c1",
+          "source": "kakaku"
         },
         "joshin": {
           "shopId": "joshin",
@@ -7775,17 +7874,6 @@
     },
     "core-ultra-5-225f": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "Intel インテル Intel Core Ultraシリーズ Core Ultra 5 225F LGA1851ソケット対応 BX80768225F",
-          "priceYen": 30300,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008893119/",
-          "source": "direct"
-        },
         "amazon": {
           "shopId": "amazon",
           "title": "Intel Core Ultra 5 225F プロセッサー 20MBキャッシュ、10コア10スレッド最大4.90GHz、LGA1851、BXC80768225F 三年保証 並行輸入品 [並行輸入品]",
@@ -7817,6 +7905,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1824&PrdKey=K0001673196&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%3d%2fVv6e0WKODg%26subid%3d%26offerid%3d260508.1%26type%3d10%26tmpid%3d10378%26RD_PARM1%3dhttps%25253a%25252f%25252fwww%25252esofmap%25252ecom%25252fproduct_detail%25252fexec%25252f%25253fsku%25253d101418387%252526gid%25253d%252526utm_source%25253daff%252526utm_medium%25253dkkc&Hash=98f050b48b8a3ad791d2fd528e0398e5",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "インテル Core Ultra 5 225F BOX",
+          "priceYen": 30300,
+          "originalPriceYen": null,
+          "explicitPointYen": 3030,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001673196&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008893119%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dIntel%2bCore%2bUltra%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25BA%2bCore%2bUltra%2b5%2b225F%2bLGA1851%25E3%2582%25BD%25E3%2582%25B1%25E3%2583%2583%25E3%2583%2588%25E5%25AF%25BE%25E5%25BF%259C%2bBX80768225F&Hash=93114a79def808d5653d2afadb633523",
           "source": "kakaku"
         },
         "biccamera": {
@@ -7958,17 +8057,6 @@
     },
     "core-i5-14500": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "Intel インテル 第14世代 Core i5-14500 BX8071514500",
-          "priceYen": 50160,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008228611/",
-          "source": "direct"
-        },
         "dospara": {
           "shopId": "dospara",
           "title": "インテル Core i5 14500 BOX",
@@ -8009,7 +8097,7 @@
           "title": "インテル Core i5 14500 BOX",
           "priceYen": 44384,
           "originalPriceYen": null,
-          "explicitPointYen": null,
+          "explicitPointYen": 5016,
           "isSale": false,
           "stockText": "5営業日以内",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2410&PrdKey=K0001596167&Url=https%3a%2f%2fkaago.com%2fsunbaikal%2f%3fitemcode%3d0735858547611%26cvr_01%3dK0001596167%26cvr_02%3d43980%26cvr_03%3d44%26cvr_04%3d2%26cvr_05%3d44384%26cvr_06%3d5%26cvr_07%3d4.25%26cvr_08%3d17%26cvr_09%3d48%26cvr_10%3d2410%26cvr_11%3d20261227%26cvr_cd%3d1090cb4de83baf93aaa7dc603bc1dd79&Hash=0ba409db6f32cfa7dba82f191d2196f9",
@@ -8156,7 +8244,7 @@
       "offers": {
         "amazon": {
           "shopId": "amazon",
-          "title": "インテル INTEL CPU Core i7-12700F / 12/20 / 2.1GHz / 6xxChipset / BX8071512700F 【 国内正規流通品 】",
+          "title": "インテル Core i7 12700F BOX",
           "priceYen": 55980,
           "originalPriceYen": null,
           "explicitPointYen": 560,
@@ -8238,11 +8326,11 @@
           "title": "AMD Ryzen 5 9600X 6コア12スレッド Socket AM5 【国内正規代理店品】 100-100001405WOF/WT-1Y",
           "priceYen": 35732,
           "originalPriceYen": null,
-          "explicitPointYen": null,
+          "explicitPointYen": 369,
           "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0HHJ8BY7S",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001630333&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0D6NN6TM7%252fref%253dasc_df_B0D6NN6TM71798275600000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0D6NN6TM7_K0001630333_0f5%2526me%253dA2BFR6KH3V76CM&Hash=9932451345324b7d387fe5b92d38725e",
+          "source": "kakaku"
         },
         "joshin": {
           "shopId": "joshin",
@@ -8286,6 +8374,17 @@
           "isSale": false,
           "stockText": "5営業日以内",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2047&PrdKey=K0001630333&Url=https%3a%2f%2fshop.applied-net.co.jp%2fshopdetail%2f000000452755%2f&Hash=998974431d13586527261f68fcf32f91",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 5 9600X BOX",
+          "priceYen": 45940,
+          "originalPriceYen": null,
+          "explicitPointYen": 4594,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001630333&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008661708%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dRyzen%2b5%2b9000%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25BA%2bAMD%2bRyzen%2b5%2b9600X%2b100-100001405WOF&Hash=200f6c741bb10f5e40bfc8bda259148e",
           "source": "kakaku"
         },
         "pcones": {
@@ -8470,14 +8569,14 @@
         },
         "amazon": {
           "shopId": "amazon",
-          "title": "AMD CPU Ryzen 5 9600 W/Wraith Stealth Cooler BOX 100-100000718BOX CP1655",
+          "title": "AMD Ryzen 5 9600 BOX",
           "priceYen": 36980,
-          "originalPriceYen": 43011,
+          "originalPriceYen": null,
           "explicitPointYen": 370,
-          "isSale": true,
+          "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0FHDXP318",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001680188&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0FHDXP318%252fref%253dasc_df_B0FHDXP3181798326000000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0FHDXP318_K0001680188_7ee%2526me%253dAXCLB9PB3S52U&Hash=62cc633fce4b53bb05dcca815c8163b3",
+          "source": "kakaku"
         },
         "joshin": {
           "shopId": "joshin",
@@ -8521,6 +8620,17 @@
           "isSale": false,
           "stockText": "5営業日以内",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2047&PrdKey=K0001680188&Url=https%3a%2f%2fshop.applied-net.co.jp%2fshopdetail%2f000000452756%2f&Hash=43c8b7fd02136f6b0babeb82cb138c96",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 5 9600 BOX",
+          "priceYen": 43330,
+          "originalPriceYen": null,
+          "explicitPointYen": 4333,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001680188&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008988538%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dAMD%2bRyzen%2b5%2b9600%2b%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B5%2b100-100000718BOX&Hash=a8c6309cae6fe428e95799b81960fbbe",
           "source": "kakaku"
         },
         "pcones": {
@@ -8850,25 +8960,14 @@
         }
       },
       "kakakuLowest": {
-        "lowestPrice": 30980,
-        "lowestShop": "PC-IDEA",
+        "lowestPrice": 30888,
+        "lowestShop": "エクセラー",
         "itemUrl": "https://kakaku.com/item/K0001395721/",
         "title": "インテル Core i5 12600KF BOX"
       }
     },
     "ryzen-5-7600x": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "日本AMD AMD Zen 4 アーキテクチャー採用 AMD Ryzen 5 7600X 100-100000593WOF",
-          "priceYen": 60160,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001007407645/",
-          "source": "direct"
-        },
         "pcones": {
           "shopId": "pcones",
           "title": "AMD Ryzen 5 7600X BOX",
@@ -9025,6 +9124,17 @@
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1925&PrdKey=K0001791618&Url=https%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%3d%2fVv6e0WKODg%26subid%3d0%26offerid%3d139701.1%26type%3d10%26tmpid%3d2284%26RD_PARM1%3dhttps%25253A%25252F%25252Fwww.kojima.net%25252Fec%25252Fprod_detail.html%25253Fprod%25253D0730143318471%252526sku%25253D0730143318471%252526utm_source%25253Daffiliate%252526utm_medium%25253Dcpa%252526utm_campaign%25253Daff_01_kakaku%252526argument%25253DHk5pL55q%252526dmai%25253Daf_01_kakaku&Hash=3337a057ad5970ff7c3bd2717c49b507",
           "source": "kakaku"
         },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 7 5800X3D 10th Anniversary Edition BOX",
+          "priceYen": 62200,
+          "originalPriceYen": null,
+          "explicitPointYen": 6220,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001791618&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001009955638%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dAMD%2bRyzen%2b7%2b5800X3D%2b%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%259F%25E3%2583%25B3%25E3%2582%25B0%2b%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B5%2b10th%2bAnniversary%2bEdition%2bAMD%2bRyzen%2b7%2b5800X3D%2b10th%2bAnniversary%2bEdition&Hash=e4e23fd240ab0eac376bc85900f45b0d",
+          "source": "kakaku"
+        },
         "pcones": {
           "shopId": "pcones",
           "title": "AMD Ryzen 7 5800X3D 10th Anniversary Edition BOX",
@@ -9140,10 +9250,10 @@
       "offers": {
         "amazon": {
           "shopId": "amazon",
-          "title": "AMD Ryzen 7 5800X 3.8GHz 8コア L3 デスクトッププロセッサ OEM/トレイ",
-          "priceYen": 37172,
+          "title": "AMD Ryzen 7 5800X BOX",
+          "priceYen": 38315,
           "originalPriceYen": null,
-          "explicitPointYen": 372,
+          "explicitPointYen": null,
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://www.amazon.co.jp/dp/B097CC9Q5X",
@@ -9327,6 +9437,28 @@
           "isSale": false,
           "stockText": "4営業日以内",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2047&PrdKey=K0001507447&Url=https%3a%2f%2fshop.applied-net.co.jp%2fshopdetail%2f000000422471%2f&Hash=edd15aeae2865a879032a70cd0947386",
+          "source": "kakaku"
+        },
+        "tsukumo": {
+          "shopId": "tsukumo",
+          "title": "AMD Ryzen 5 7600 BOX",
+          "priceYen": 36736,
+          "originalPriceYen": null,
+          "explicitPointYen": null,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001507447&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0730143314572%252F%253Fcid%253Dkakakukcom&Hash=d6d89b2a447137ff68288b1e0b335aab",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 5 7600 BOX",
+          "priceYen": 37600,
+          "originalPriceYen": null,
+          "explicitPointYen": 3760,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001507447&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001007562261%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dRADEON%25E3%2582%25B0%25E3%2583%25A9%25E3%2583%2595%25E3%2582%25A3%25E3%2583%2583%25E3%2582%25AF%25E6%2590%25AD%25E8%25BC%2589%2bRyzen%2b5%2bCPU%2bAMD%2bRyzen%2b5%2b7600%2b100-100001015BOX&Hash=8b14e494728a7d9c0c99b74afa80005f",
           "source": "kakaku"
         },
         "pcones": {
@@ -9535,6 +9667,17 @@
           "isSale": false,
           "stockText": "4営業日以内",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2047&PrdKey=K0001429753&Url=https%3a%2f%2fshop.applied-net.co.jp%2fshopdetail%2f000000422468%2f&Hash=7471bc8972aa640a522a93c5bbabe44d",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 7 5700X BOX",
+          "priceYen": 38660,
+          "originalPriceYen": null,
+          "explicitPointYen": 3866,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001429753&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001007052138%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dAMD%2bRyzen%2b7%2b5700X%2bAMD%2bRyzen%2b7%2b5700X%2b100-100000926WOF&Hash=6fee407cb98f7408fb4e80e32fba7e46",
           "source": "kakaku"
         },
         "pcones": {
@@ -9934,6 +10077,17 @@
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=3909&PrdKey=K0001596169&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%253D%252FVv6e0WKODg%2526subid%253D1%2526offerid%253D81293%252E1%2526type%253D10%2526tmpid%253D1863%2526RD%255FPARM1%253Dhttp%25253A%25252F%25252Fwww%252Epc%252Dkoubou%252Ejp%25252Fproducts%25252Fdetail%252Ephp%253Fproduct%255Fid%253D1041406&Hash=5ddcb44ac1cfdcc4175a4cb48b0b1f2b",
           "source": "kakaku"
         },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "インテル Core i5 14400F BOX",
+          "priceYen": 29200,
+          "originalPriceYen": null,
+          "explicitPointYen": 2920,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001596169&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008228610%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3d%25E7%25AC%25AC14%25E4%25B8%2596%25E4%25BB%25A3%2bCore%2bi5-14400F%2bBX8071514400F&Hash=cc2c04aff47c84dd7d86658851be9089",
+          "source": "kakaku"
+        },
         "joshin": {
           "shopId": "joshin",
           "title": "インテル Core i5 14400F BOX",
@@ -10068,7 +10222,7 @@
       "offers": {
         "amazon": {
           "shopId": "amazon",
-          "title": "インテル CPU BX8070811900K シール付き Corei9-11900K 8コア 3.50 GHz LGA1200 5xxChipset 125W【日本正規流通品】",
+          "title": "インテル Core i9 11900K BOX",
           "priceYen": 68800,
           "originalPriceYen": null,
           "explicitPointYen": null,
@@ -10126,8 +10280,8 @@
           "explicitPointYen": null,
           "isSale": true,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0CQ4GYTTX",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001603516&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0CQ4GYTTX%252fref%253dasc_df_B0CQ4GYTTX1798275600000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0CQ4GYTTX_K0001603516_9c8%2526me%253dAXCLB9PB3S52U&Hash=3edcdbc1774bb7242294eb4563d5e6c0",
+          "source": "kakaku"
         },
         "joshin": {
           "shopId": "joshin",
@@ -10204,6 +10358,17 @@
           "isSale": false,
           "stockText": "5営業日以内",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2047&PrdKey=K0001603516&Url=https%3a%2f%2fshop.applied-net.co.jp%2fshopdetail%2f000000452758%2f&Hash=312b80045981e1d491e16ecd9da4ace1",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 5 8600G BOX",
+          "priceYen": 37210,
+          "originalPriceYen": null,
+          "explicitPointYen": 3721,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001603516&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008282755%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dRyzen5%2b8000%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25BA%2b%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B5%2bAMD%2bRyzen%2b5%2b8600G%2b100-100001237BOX&Hash=4dd86c865d210851a6fe22ba7a0f9750",
           "source": "kakaku"
         },
         "pcones": {
@@ -10353,8 +10518,19 @@
           "explicitPointYen": 328,
           "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0CQ1M1YXM",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001596168&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0CQ1M1YXM%252fref%253dasc_df_B0CQ1M1YXM1798326000000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0CQ1M1YXM_K0001596168_b7b%2526me%253dAXCLB9PB3S52U&Hash=0d6d9c70e43bd8800039426850202724",
+          "source": "kakaku"
+        },
+        "dospara": {
+          "shopId": "dospara",
+          "title": "インテル Core i5 14400 BOX",
+          "priceYen": 32800,
+          "originalPriceYen": null,
+          "explicitPointYen": 164,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1547&PrdKey=K0001596168&Url=https%3a%2f%2fwww.dospara.co.jp%2fSBR1481%2fIC497967.html%3futm_source%3dkakaku.com%26utm_medium%3dreferral%26utm_campaign%3dkakaku_parts_camp%26_bdadid%3dJPGTE5.00002isv&Hash=d6e9d5e57c8b411d030d6cddea9f685b",
+          "source": "kakaku"
         },
         "dospara": {
           "shopId": "dospara",
@@ -10378,6 +10554,17 @@
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=3909&PrdKey=K0001596168&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%253D%252FVv6e0WKODg%2526subid%253D1%2526offerid%253D81293%252E1%2526type%253D10%2526tmpid%253D1863%2526RD%255FPARM1%253Dhttp%25253A%25252F%25252Fwww%252Epc%252Dkoubou%252Ejp%25252Fproducts%25252Fdetail%252Ephp%253Fproduct%255Fid%253D1041408&Hash=758948852efb7bf0d323e26f01e3c0c0",
           "source": "kakaku"
         },
+        "tsukumo": {
+          "shopId": "tsukumo",
+          "title": "インテル Core i5 14400 BOX",
+          "priceYen": 32800,
+          "originalPriceYen": null,
+          "explicitPointYen": null,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001596168&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0735858547574%252F%253Fcid%253Dkakakukcom&Hash=dd128526035e394d6aca865808192636",
+          "source": "kakaku"
+        },
         "joshin": {
           "shopId": "joshin",
           "title": "インテル Core i5 14400 BOX",
@@ -10387,6 +10574,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1877&PrdKey=K0001596168&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d3343316%26pid%3d884622237%26vc_url%3dhttps%253A%252F%252Fjoshinweb%252ejp%252Fperipheral%252F22814%252F0735858547574%252ehtml%253FACK%253DADKC%2526utm_source%253Dkakaku%2526utm_medium%253Daffiliate&Hash=ba4f6a3083a7cf111fa2787a0136abf7",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "インテル Core i5 14400 BOX",
+          "priceYen": 38370,
+          "originalPriceYen": null,
+          "explicitPointYen": 3837,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001596168&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008228609%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3d%25E7%25AC%25AC14%25E4%25B8%2596%25E4%25BB%25A3%2bCore%2bi5-14400%2bBX8071514400&Hash=b4cd3288c086453a03bafade6901f0c7",
           "source": "kakaku"
         },
         "pcones": {
@@ -10606,7 +10804,7 @@
       "offers": {
         "amazon": {
           "shopId": "amazon",
-          "title": "AMD Ryzen 7 5700G with Wraith Stealth cooler 3.8GHz 8コア / 16スレッド 72MB 100-000263BOX 三年保証 [並行輸入品]",
+          "title": "AMD Ryzen 7 5700G BOX",
           "priceYen": 39980,
           "originalPriceYen": null,
           "explicitPointYen": 400,
@@ -10917,14 +11115,14 @@
       "offers": {
         "amazon": {
           "shopId": "amazon",
-          "title": "AMD Ryzen 7 3700X with Wraith Prism cooler 3.6GHz 8コア / 16スレッド 36MB 65W【国内正規代理店品】 100-100000071BOX",
+          "title": "AMD Ryzen 7 3700X BOX",
           "priceYen": 44041,
           "originalPriceYen": null,
           "explicitPointYen": 881,
           "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B07SXMZLPK",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001172060&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB07SXMZLPK%252fref%253dasc_df_B07SXMZLPK1798304400000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B07SXMZLPK_K0001172060_5ea%2526me%253dA3RUHLNRJN41JI&Hash=958a0bd8d4a07f8519f0cbb5cf2cceec",
+          "source": "kakaku"
         }
       },
       "kakakuLowest": {
@@ -11056,14 +11254,14 @@
         },
         "amazon": {
           "shopId": "amazon",
-          "title": "AMD CPU Ryzen 5 8500G BOX With Wraith Stealth Cooler 100-100000931BOX CP1453",
+          "title": "AMD Ryzen 5 8500G BOX",
           "priceYen": 24980,
-          "originalPriceYen": 29072,
+          "originalPriceYen": null,
           "explicitPointYen": 250,
-          "isSale": true,
+          "isSale": false,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0CQ4JV8D5",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001603517&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0CQ4JV8D5%252fref%253dasc_df_B0CQ4JV8D51798336800000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0CQ4JV8D5_K0001603517_2fb%2526me%253dAXCLB9PB3S52U&Hash=8c3b492f5cd41d78760680c943254e53",
+          "source": "kakaku"
         },
         "joshin": {
           "shopId": "joshin",
@@ -11118,6 +11316,28 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=3909&PrdKey=K0001603517&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%253D%252FVv6e0WKODg%2526subid%253D1%2526offerid%253D81293%252E1%2526type%253D10%2526tmpid%253D1863%2526RD%255FPARM1%253Dhttp%25253A%25252F%25252Fwww%252Epc%252Dkoubou%252Ejp%25252Fproducts%25252Fdetail%252Ephp%253Fproduct%255Fid%253D1049803&Hash=b4ce62eba1881784014fee16c1c0b6a9",
+          "source": "kakaku"
+        },
+        "biccamera": {
+          "shopId": "biccamera",
+          "title": "AMD Ryzen 5 8500G BOX",
+          "priceYen": 28600,
+          "originalPriceYen": null,
+          "explicitPointYen": 2860,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1676&PrdKey=K0001603517&Url=https%3a%2f%2flinksynergy.jrs5.com%2fdeeplink%3fid%3d%2fVv6e0WKODg%26mid%3d37404%26murl%3dhttps%253a%252f%252fwww%252ebiccamera%252ecom%252fbc%252fitem%252f12618459%252f&Hash=e65419a51a2220c880fa0cf6ddb30d27",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "AMD Ryzen 5 8500G BOX",
+          "priceYen": 28600,
+          "originalPriceYen": null,
+          "explicitPointYen": 2860,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001603517&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008282756%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3dRyzen5%2b8000%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%25BC%25E3%2582%25BA%2b%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2583%2583%25E3%2582%25B5%2bAMD%2bRyzen%2b5%2b8500G%2b100-100000931BOX&Hash=ed5d82c4dc6791b60ae64a8c88d40b09",
           "source": "kakaku"
         },
         "biccamera": {
@@ -11336,6 +11556,17 @@
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=3909&PrdKey=K0001429754&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%253D%252FVv6e0WKODg%2526subid%253D1%2526offerid%253D81293%252E1%2526type%253D10%2526tmpid%253D1863%2526RD%255FPARM1%253Dhttp%25253A%25252F%25252Fwww%252Epc%252Dkoubou%252Ejp%25252Fproducts%25252Fdetail%252Ephp%253Fproduct%255Fid%253D891094&Hash=ed729796975f6d828dfb431005b1427d",
           "source": "kakaku"
         },
+        "tsukumo": {
+          "shopId": "tsukumo",
+          "title": "AMD Ryzen 5 5600 BOX",
+          "priceYen": 29949,
+          "originalPriceYen": null,
+          "explicitPointYen": null,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001429754&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0730143314190%252F%253Fcid%253Dkakakukcom&Hash=f62e45470e46ffbfb9a8f655e763036f",
+          "source": "kakaku"
+        },
         "pcones": {
           "shopId": "pcones",
           "title": "AMD Ryzen 5 5600 BOX",
@@ -11461,19 +11692,7 @@
       }
     },
     "core-i7-11700": {
-      "offers": {
-        "amazon": {
-          "shopId": "amazon",
-          "title": "インテル CPU BX8070811700K シール付き Corei7-11700 8コア 3.60 GHz LGA1200 5xxChipset 125W【日本正規流通品】",
-          "priceYen": 64800,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B08X6ND3WP",
-          "source": "direct"
-        }
-      },
+      "offers": {},
       "kakakuLowest": null
     },
     "ryzen-7-pro-4750g": {
@@ -11551,9 +11770,9 @@
         "biccamera": {
           "shopId": "biccamera",
           "title": "AMD Ryzen 5 5500F BOX",
-          "priceYen": 18867,
+          "priceYen": 20756,
           "originalPriceYen": null,
-          "explicitPointYen": 1887,
+          "explicitPointYen": 2076,
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1676&PrdKey=K0001812298&Url=https%3a%2f%2flinksynergy.jrs5.com%2fdeeplink%3fid%3d%2fVv6e0WKODg%26mid%3d37404%26murl%3dhttps%253a%252f%252fwww%252ebiccamera%252ecom%252fbc%252fitem%252f15820691%252f&Hash=77ee17eff82643eca6ace0f343a3bb80",
@@ -11684,8 +11903,8 @@
           "explicitPointYen": null,
           "isSale": true,
           "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0CQ4H1B5B",
-          "source": "direct"
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001603514&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0CQ4H1B5B%252fref%253dasc_df_B0CQ4H1B5B1798282800000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0CQ4H1B5B_K0001603514_91b%2526me%253dA3LXECDXZV3D84&Hash=e637f0a78fdb8eb49e90d8615cd69a86",
+          "source": "kakaku"
         },
         "joshin": {
           "shopId": "joshin",
@@ -12080,7 +12299,7 @@
       "offers": {
         "amazon": {
           "shopId": "amazon",
-          "title": "インテル INTEL CPU Core i5-12400 /6/12 / 2.5GHz / 6xxChipset / BX8071512400/A 【 国内正規流通品 】",
+          "title": "インテル Core i5 12400 BOX",
           "priceYen": 34980,
           "originalPriceYen": null,
           "explicitPointYen": 350,
@@ -12331,7 +12550,7 @@
           "title": "【Amazon.co.jp限定】 インテル（intel） CPU 第14世代 Core i3 14100F 国内正規代理店保証1年付",
           "priceYen": 17850,
           "originalPriceYen": null,
-          "explicitPointYen": 179,
+          "explicitPointYen": 78,
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://www.amazon.co.jp/dp/B0CQ3N4MVH",
@@ -12447,28 +12666,6 @@
     },
     "core-i3-14100": {
       "offers": {
-        "tsukumo": {
-          "shopId": "tsukumo",
-          "title": "Core i3-14100　BX8071514100",
-          "priceYen": 21270,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫あり",
-          "url": "https://shop.tsukumo.co.jp/goods/0735858547512/",
-          "source": "direct"
-        },
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "Intel インテル 第14世代 Core i3-14100 BX8071514100",
-          "priceYen": 23620,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008228607/",
-          "source": "direct"
-        },
         "dospara": {
           "shopId": "dospara",
           "title": "インテル Core i3 14100 BOX",
@@ -12491,6 +12688,17 @@
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=3909&PrdKey=K0001596170&Url=http%3a%2f%2fclick.linksynergy.com%2ffs-bin%2fclick%3fid%253D%252FVv6e0WKODg%2526subid%253D1%2526offerid%253D81293%252E1%2526type%253D10%2526tmpid%253D1863%2526RD%255FPARM1%253Dhttp%25253A%25252F%25252Fwww%252Epc%252Dkoubou%252Ejp%25252Fproducts%25252Fdetail%252Ephp%253Fproduct%255Fid%253D1041396&Hash=beaf74ee4742c1ac61430792e49a440d",
           "source": "kakaku"
         },
+        "tsukumo": {
+          "shopId": "tsukumo",
+          "title": "インテル Core i3 14100 BOX",
+          "priceYen": 21270,
+          "originalPriceYen": null,
+          "explicitPointYen": null,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1827&PrdKey=K0001596170&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d36997%26pid%3d878233630%26vc_url%3dhttp%253A%252F%252Fshop.tsukumo.co.jp%252Fgoods%252F0735858547512%252F%253Fcid%253Dkakakukcom&Hash=33af2f0e575306c66ac9539881ad0f1a",
+          "source": "kakaku"
+        },
         "joshin": {
           "shopId": "joshin",
           "title": "インテル Core i3 14100 BOX",
@@ -12500,6 +12708,17 @@
           "isSale": false,
           "stockText": "在庫あり",
           "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1877&PrdKey=K0001596170&Url=http%3a%2f%2fck.jp.ap.valuecommerce.com%2fservlet%2freferral%3fsid%3d3343316%26pid%3d884622237%26vc_url%3dhttps%253A%252F%252Fjoshinweb%252ejp%252Fperipheral%252F22814%252F0735858547512%252ehtml%253FACK%253DADKC%2526utm_source%253Dkakaku%2526utm_medium%253Daffiliate&Hash=a296574206ad9ec73e648f013974e0d1",
+          "source": "kakaku"
+        },
+        "yodobashi": {
+          "shopId": "yodobashi",
+          "title": "インテル Core i3 14100 BOX",
+          "priceYen": 23620,
+          "originalPriceYen": null,
+          "explicitPointYen": 2362,
+          "isSale": false,
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=2220&PrdKey=K0001596170&Url=http%3a%2f%2fwww.yodobashi.com%2fec%2fproduct%2f100000001008228607%3fkad1%3d1%26xfr%3dkad%26utm_source%3dkakaku%26utm_medium%3dcpc%26utm_term%3d%25E7%25AC%25AC14%25E4%25B8%2596%25E4%25BB%25A3%2bCore%2bi3-14100%2bBX8071514100&Hash=aaaae788fc9fb23b24186282ec27b164",
           "source": "kakaku"
         },
         "pcones": {
@@ -12671,8 +12890,8 @@
         }
       },
       "kakakuLowest": {
-        "lowestPrice": 19980,
-        "lowestShop": "Amazon.co.jp",
+        "lowestPrice": 20480,
+        "lowestShop": "PC-IDEA",
         "itemUrl": "https://kakaku.com/item/K0001506434/",
         "title": "インテル Core i3 13100F BOX"
       }
@@ -12766,26 +12985,14 @@
       }
     },
     "ryzen-5-2600x": {
-      "offers": {
-        "amazon": {
-          "shopId": "amazon",
-          "title": "AMD CPU Ryzen 5 2600X with Wraith Spire cooler YD260XBCAFBOX",
-          "priceYen": 32994,
-          "originalPriceYen": null,
-          "explicitPointYen": 330,
-          "isSale": false,
-          "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B07B428V2L",
-          "source": "direct"
-        }
-      },
+      "offers": {},
       "kakakuLowest": null
     },
     "core-i3-12100": {
       "offers": {
         "amazon": {
           "shopId": "amazon",
-          "title": "インテル INTEL CPU Core i3-12100 / 4/8 / 3.3GHz / 6xxChipset / BX8071512100 【 国内正規流通品 】",
+          "title": "インテル Core i3 12100 BOX",
           "priceYen": 29980,
           "originalPriceYen": null,
           "explicitPointYen": 300,
@@ -12890,16 +13097,16 @@
     },
     "ryzen-3-5300g": {
       "offers": {
-        "yodobashi": {
-          "shopId": "yodobashi",
-          "title": "日本AMD AMD AMD Ryzen 3 5300G プロセッサ 100-100000253BOX",
-          "priceYen": 22000,
+        "amazon": {
+          "shopId": "amazon",
+          "title": "AMD Ryzen 3 5300G BOX",
+          "priceYen": 20000,
           "originalPriceYen": null,
-          "explicitPointYen": null,
+          "explicitPointYen": 200,
           "isSale": false,
-          "stockText": "在庫残少",
-          "url": "https://www.yodobashi.com/product/100000001008796506/",
-          "source": "direct"
+          "stockText": "在庫あり",
+          "url": "https://c.kakaku.com/forwarder/forward.aspx?ShopCD=1208&PrdKey=K0001661915&Url=https%3a%2f%2fkakaku.com%2fpt%2fard.asp%3furl%3dhttps%253a%252f%252fwww.amazon.co.jp%252fdp%252fB0DK9PHGGM%252fref%253dasc_df_B0DK9PHGGM1798326000000%253ftag%253dkakaku-subtag-22%2526linkCode%253ddf0%2526ascsubtag%253dkakaku-pc-pcparts-22_B0DK9PHGGM_K0001661915_424%2526me%253dAN1VRQENFRJN5&Hash=7b8065916bd6d95014a8490c6facdc0e",
+          "source": "kakaku"
         },
         "amazon": {
           "shopId": "amazon",
@@ -13352,19 +13559,7 @@
       }
     },
     "ryzen-5-2400g": {
-      "offers": {
-        "amazon": {
-          "shopId": "amazon",
-          "title": "AMD CPU Ryzen 5 2400G with Wraith Stealth cooler YD2400C5FBBOX",
-          "priceYen": 17000,
-          "originalPriceYen": null,
-          "explicitPointYen": null,
-          "isSale": false,
-          "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B079D8FD28",
-          "source": "direct"
-        }
-      },
+      "offers": {},
       "kakakuLowest": null
     },
     "core-i7-3960x": {
@@ -14057,19 +14252,7 @@
       "kakakuLowest": null
     },
     "a8-7600": {
-      "offers": {
-        "amazon": {
-          "shopId": "amazon",
-          "title": "A A8 シリーズ A8-7600 A8 7600 3.1GHz クアッドコア プロセッサ CPU AD7600YBI44JA AD760BYBI44JA ソケット FM2 +",
-          "priceYen": 9008,
-          "originalPriceYen": null,
-          "explicitPointYen": 90,
-          "isSale": false,
-          "stockText": "在庫あり",
-          "url": "https://www.amazon.co.jp/dp/B0DZ67Z9T9",
-          "source": "direct"
-        }
-      },
+      "offers": {},
       "kakakuLowest": null
     },
     "a10-7860k": {
