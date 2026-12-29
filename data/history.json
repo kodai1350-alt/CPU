@@ -35,9 +35,9 @@
       },
       {
         "date": "2026-12-29",
-        "minTaxPrice": 2266320,
+        "minTaxPrice": 2260930,
         "minTaxShop": "kakaku_other",
-        "minEffPrice": 2260862,
+        "minEffPrice": 2255705,
         "minEffShop": "kakaku_other",
         "shopCount": 7
       }
@@ -1501,7 +1501,7 @@
         "minTaxShop": "amazon",
         "minEffPrice": 30420,
         "minEffShop": "sofmap",
-        "shopCount": 17
+        "shopCount": 18
       }
     ],
     "ryzen-9-7900x": [
@@ -2517,7 +2517,7 @@
       },
       {
         "date": "2026-12-29",
-        "minTaxPrice": 62196,
+        "minTaxPrice": 62179,
         "minTaxShop": "kakaku_other",
         "minEffPrice": 62140,
         "minEffShop": "amazon",
@@ -2643,9 +2643,9 @@
       },
       {
         "date": "2026-12-29",
-        "minTaxPrice": 59888,
+        "minTaxPrice": 59711,
         "minTaxShop": "kakaku_other",
-        "minEffPrice": 59888,
+        "minEffPrice": 59711,
         "minEffShop": "kakaku_other",
         "shopCount": 16
       }
@@ -2857,7 +2857,7 @@
         "minTaxShop": "kakaku_other",
         "minEffPrice": 42126,
         "minEffShop": "kakaku_other",
-        "shopCount": 16
+        "shopCount": 17
       }
     ],
     "core-i7-13700": [
@@ -3063,7 +3063,7 @@
       },
       {
         "date": "2026-12-29",
-        "minTaxPrice": 49127,
+        "minTaxPrice": 49075,
         "minTaxShop": "kakaku_other",
         "minEffPrice": 49055,
         "minEffShop": "dospara",
@@ -3147,9 +3147,9 @@
       },
       {
         "date": "2026-12-29",
-        "minTaxPrice": 41583,
+        "minTaxPrice": 41539,
         "minTaxShop": "kakaku_other",
-        "minEffPrice": 41583,
+        "minEffPrice": 41539,
         "minEffShop": "kakaku_other",
         "shopCount": 13
       }
@@ -3747,9 +3747,9 @@
       },
       {
         "date": "2026-12-29",
-        "minTaxPrice": 34592,
+        "minTaxPrice": 34559,
         "minTaxShop": "kakaku_other",
-        "minEffPrice": 34592,
+        "minEffPrice": 34559,
         "minEffShop": "kakaku_other",
         "shopCount": 15
       }
@@ -3983,7 +3983,7 @@
       },
       {
         "date": "2026-12-29",
-        "minTaxPrice": 50471,
+        "minTaxPrice": 50426,
         "minTaxShop": "kakaku_other",
         "minEffPrice": 50382,
         "minEffShop": "sofmap",
@@ -6017,9 +6017,9 @@
       },
       {
         "date": "2026-12-29",
-        "minTaxPrice": 159495,
+        "minTaxPrice": 138435,
         "minTaxShop": "kakaku_other",
-        "minEffPrice": 159495,
+        "minEffPrice": 138435,
         "minEffShop": "kakaku_other",
         "shopCount": 1
       }
@@ -6535,9 +6535,9 @@
       },
       {
         "date": "2026-12-29",
-        "minTaxPrice": 98945,
+        "minTaxPrice": 98928,
         "minTaxShop": "kakaku_other",
-        "minEffPrice": 98945,
+        "minEffPrice": 98928,
         "minEffShop": "kakaku_other",
         "shopCount": 2
       }
@@ -6973,5 +6973,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-28T20:27:40.649Z"
+  "updatedAt": "2026-12-29T05:15:34.438Z"
 }
